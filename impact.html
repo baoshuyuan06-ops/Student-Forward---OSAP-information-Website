@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impacts Analysis &amp; Data Visualization | Student Forward — OSAP 2026</title>
+  <meta name="description"
+    content="Researching the short-term and long-term impacts of OSAP policy changes through clear, accessible data.">
+  <link rel="icon" type="image/svg+xml" href="Images/favicon.svg">
+  
+  <!--CSS Link-->
+  <link rel="stylesheet" href="css/impact.css">
+  
+  <!--font family: Raleway and Bodoni Moda-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap" rel="stylesheet">
+
+
+  <!--icons-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body id="top">
+
+  <header class="header">
+    <a href="index.html" class="logo">
+      <img src="images/Student_Forward_Logo.png" alt="A logo of Student Forward">
+    </a>
+
+    <!-- Hamburger Menu Button-->
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false"
+      aria-controls="nav-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="nav-menu" aria-label="Main Navigation">
+      <a href="index.html">Home</a>
+      <a href="osap-history.html">OSAP History</a>
+      <a href="impact.html" class="active" aria-current="page">Impact</a>
+      <a href="resources.html">Resources</a>
+      <a href="calculator.html">Calculator</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <h1>Impacts Analysis &amp; Data Visualization</h1>
+    <p class="lead">Researching the short-term and long-term impacts of OSAP policy changes through clear, accessible
+      data.</p>
+    <div class="hero-actions">
+      <a class="btn" id="toggleView" href="#application-volume">
+        <span id="toggleLabel">Explore the data</span>
+        <svg id="toggleIcon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M8 3v10M4 9l4 4 4-4" 
+           stroke="currentColor" 
+           stroke-width="1.6" 
+           stroke-linecap="round"
+           stroke-linejoin="round" />
+        </svg>
+      </a>
+      <a class="btn" id="supportBtn" href="#support-information">View Supporting Research</a>
+    </div>
+    <p class="hero-meta">Last updated December 2026 &nbsp;·&nbsp; Data: Government of Ontario, FAO Ontario, ESDC, CBC
+      News</p>
+    <hr class="hero-rule">
+  </section>
+
+  <main class="page">
+
+    <!-- Short-term / Long-term impact cards -->
+    <section class="impact-grid" id="analysis" aria-label="Short-term and long-term impacts">
+      <article class="impact-card reveal">
+        <h2>Short Terms Impact</h2>
+        <p class="impact-sub">Immediate effects for the 2026-27 academic year</p>
+        <p class="impact-lede">From 1 August 2026, Ontario caps the grant share of provincial OSAP funding and moves
+          most aid into repayable loans. The first effects are felt in the 2026-27 aid package.</p>
+        <ul>
+          <li>
+            <strong>Grant cap falls from 85% to 25%.</strong> 
+            At least 75% of provincial OSAP funding must now be taken as a repayable loan for programs starting on or after 1 August 2026.
+            <!-- Citation links to the relevant sources -->
+            <sup class="cite">
+              <a href="#ref1">[1]</a>
+              <a href="#ref6">[6]</a>
+            </sup>
+          </li>
+          <li>
+            <strong>Average grants drop sharply.</strong> Average OSG per full-time recipient falls from $4,225 to
+            $1,716 at universities (-59%) and from $5,889 to $2,269 at public colleges (-61%) in 2026-27.
+            <sup class="cite">
+              <a href="#ref2">[2]</a>
+            </sup>
+          </li>
+          <li>
+            <strong>Same package, more debt.</strong> In CBC's sample, total aid rises from $9,100 to $9,500, but the
+            grant falls from $3,100 to $2,300 while the loan rises from $6,000 to $7,200.
+            <sup class="cite">
+              <a href="#ref7">[7]</a>
+            </sup>
+          </li>
+          <li>
+            <strong>Career colleges and tuition.</strong> Private career colleges lose provincial grants and OSAP is
+            paused for private postsecondary institutions in 2025-26 and 2026-27; the tuition freeze ends, with
+            increases capped at 2% a year.
+            <sup class="cite">
+              <a href="#ref1">[1]</a>
+              <a href="#ref6">[6]</a>
+              <a href="#ref8">[8]</a>
+            </sup>
+          </li>
+        </ul>
+        <a class="card-link" href="#short-term">Explore short-term indicators
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 3v10M4 9l4 4 4-4" 
+             stroke="currentColor" 
+             stroke-width="1.6" 
+             stroke-linecap="round"
+             stroke-linejoin="round" />
+          </svg>
+        </a>
+      </article>
+
+      <article class="impact-card reveal">
+        <h2>Long Terms Impact</h2>
+        <p class="impact-sub">Structural effects projected to 2028-29</p>
+        <p class="impact-lede">Because loans replace grants, the change alters the cost of college and university for an
+          entire cohort of graduates — not just one year's aid package.</p>
+        <ul>
+          <li>
+            <strong>Fewer students receive a grant.</strong> OSG coverage is projected to fall from 59.0% in 2025-26
+            to 37.3% in 2026-27 and 35.8% by 2028-29.
+            <sup class="cite">
+              <a href="#ref2">[2]</a>
+            </sup>
+          </li>
+          <li>
+            <strong>Average grants stay low.</strong> Real average OSG per full-time recipient stays near $1,618 at
+            universities and $2,192 at public colleges through 2028-29; private career college grants fall to zero.
+            <sup class="cite">
+              <a href="#ref2">[2]</a>
+            </sup>
+          </li>
+          <li><strong>More repayable debt after graduation.</strong> A larger loan share shifts cost to graduates;
+            student groups warn of higher repayment burdens, and provincial loan interest still accrues in Ontario.
+            <sup class="cite"><a href="#ref8">[8]</a></sup></li>
+          <li>
+            <strong>Fiscal trade-off.</strong> OSAP cost $2.7 billion in 2025-26 and would have reached $4.1 billion
+            by 2028-29 without changes; the province paired the reform with $6.4 billion in postsecondary funding over
+            four years.
+            <sup class="cite">
+              <a href="#ref1">[1]</a>
+              <a href="#ref8">[8]</a>
+            </sup>
+          </li>
+        </ul>
+        <a class="card-link" href="#long-term">Explore the long-term trend
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <!-- Draws the downward arrow using SVG path -->
+            <path d="M8 3v10M4 9l4 4 4-4" 
+             stroke="currentColor" 
+             stroke-width="1.6" 
+             stroke-linecap="round"
+             stroke-linejoin="round" />
+          </svg>
+        </a>
+      </article>
+    </section>
+
+    <!-- Data Visualization -->
+    <section id="data-visualization" class="viz-section" aria-label="OSAP data visualization">
+
+      <!-- 1. Application Volume -->
+      <section class="card reveal" id="application-volume" aria-labelledby="h-volume">
+        <div class="card-head">
+          <h2 class="card-title" id="h-volume">Application Volume</h2>
+          <span class="card-kicker">Demand for student aid</span>
+        </div>
+        <div class="split">
+          <div class="chart-wrap">
+            <p class="chart-cap"><span class="dot"></span>Ontario students receiving Canada Student Loans, by academic
+              year</p>
+            <div id="chartVolume" class="chart" role="img"
+              aria-label="Bar chart of Ontario students receiving Canada Student Loans from 2019-20 to 2024-25. Values: 388,703; 343,144; 315,877; 310,924; 377,860; 436,277.">
+            </div>
+          </div>
+          <aside class="analysis">
+            <h3>Analysis</h3>
+            <p>Demand for OSAP rebounded sharply after the pandemic. About 
+              <strong>388,700</strong> Ontario students received a Canada Student Loan in 2019-20; the count fell to 
+              <strong>310,900</strong> by 2022-23, then climbed to 
+              <strong>436,300</strong> in 2024-25 — a 40% increase in two years.
+              <sup class="cite">
+                <a href="#ref3">[3]</a>
+                <a href="#ref4">[4]</a>
+                <a href="#ref5">[5]</a>
+              </sup>
+            </p>
+            <p>Most of the recent growth came from private career colleges: Ontario's grant spending rose by $465
+              million between 2023-24 and 2024-25, and 95% of that increase went to private career colleges.
+              <sup class="cite">
+                <a href="#ref9">[9]</a>
+                </sup> With OSAP funding for private postsecondary institutions paused for 2025-26 and 2026-27 during a sector audit, volume is expected to shift back toward publicly assisted colleges and universities.
+              <sup class="cite">
+                <a href="#ref6">[6]</a>
+              </sup>
+            </p>
+          </aside>
+        </div>
+        <p class="card-source">Source: Employment and Social Development Canada, 
+           <em>Canada Student Financial Assistance Program Annual Reports</em> 2021-22 to 2024-25.
+            <sup class="cite">
+             <a href="#ref3">[3]</a>
+             <a href="#ref4">[4]</a>
+             <a href="#ref5">[5]</a>
+            </sup>
+        </p>
+      </section>
+
+      <!-- 2. Average Award -->
+      <section class="card reveal" id="average-award" aria-labelledby="h-award">
+        <div class="card-head">
+          <h2 class="card-title" id="h-award">Average Award</h2>
+          <span class="card-kicker">Grant value per recipient</span>
+        </div>
+        <div class="split reverse">
+          <aside class="analysis">
+            <h3>Analysis</h3>
+            <p>Average non-repayable aid falls even where total eligibility holds. FAO Ontario estimates the average
+              Ontario Student Grant for a full-time university student at 
+              <strong>$4,225</strong> in 2025-26, dropping to 
+              <strong>$1,716</strong> in 2026-27 and $1,618 by 2028-29 (real 2026-27 dollars). For public college students the average falls from 
+              <strong>$5,889</strong> to 
+              <strong>$2,269</strong>.
+              <sup class="cite">
+                <a href="#ref2">[2]</a>
+              </sup>
+            </p>
+            <p>In a CBC sample, a student from a $100,000-income family was eligible for $9,100 in 2025-26 ($3,100 grant
+              + $6,000 loan). Under the 2026-27 rules the package is $9,500 — but only $2,300 is a grant and $7,200 is a
+              repayable loan.<sup class="cite"><a href="#ref7">[7]</a></sup></p>
+          </aside>
+          <div class="chart-wrap">
+            <div class="chart-legend">
+              <span><i class="dot red"></i>Public colleges</span>
+              <span><i class="dot navy"></i>Universities</span>
+              <span class="legend-note">solid = actual · dashed = projected</span>
+            </div>
+            <div id="chartAward" class="chart" role="img"
+              aria-label="Line chart of average Ontario Student Grant per full-time recipient from 2017-18 to 2028-29 for public colleges and universities. Both fall sharply in 2026-27.">
+            </div>
+          </div>
+        </div>
+        <p class="card-source">Source: Financial Accountability Office of Ontario, <em>2026 Spending Plan Review</em>,
+          Figures 4.4-4.5. Historical values from MCURES; 2025-26 preliminary as of 9 September 2026; 2026-27 to 2028-29
+          are 2026 Ontario Budget projections.
+          <sup class="cite">
+            <a href="#ref2">[2]</a>
+          </sup>
+        </p>
+      </section>
+
+      <!-- 3. Short-term Indicators -->
+      <section class="card reveal" id="short-term" aria-labelledby="h-short">
+        <div class="card-head underline">
+          <h2 class="card-title" id="h-short">Short-term Indicators</h2>
+          <span class="card-kicker">What changes in 2026-27</span>
+        </div>
+        <div class="mini-grid">
+          <article class="mini-card">
+            <span class="mini-label">Grant share cap</span>
+            <div id="miniDonut" class="mini-chart" role="img"
+              aria-label="Donut chart: a maximum of 25 percent of provincial OSAP funding can be a grant, and at least 75 percent must be a loan.">
+            </div>
+            <div class="mini-stat">
+              <strong>85% → 25%</strong>
+              <span>Maximum share of provincial OSAP funding that can be received as a grant</span>
+            </div>
+          </article>
+          <article class="mini-card">
+            <span class="mini-label">University grant</span>
+            <div id="miniGrant" class="mini-chart" role="img"
+              aria-label="Bar chart: average Ontario Student Grant per full-time university recipient falls from $4,225 in 2025-26 to $1,716 in 2026-27.">
+            </div>
+            <div class="mini-stat">
+              <strong>-59%</strong>
+              <span>Average OSG per full-time university recipient, 2025-26 to 2026-27</span>
+            </div>
+          </article>
+          <article class="mini-card">
+            <span class="mini-label">Student coverage</span>
+            <div id="miniShare" class="mini-chart" role="img"
+              aria-label="Bar chart: share of Ontario-resident postsecondary students receiving the Ontario Student Grant falls from 59.0 percent in 2025-26 to 37.3 percent in 2026-27.">
+            </div> 
+            <div class="mini-stat">
+              <strong>59.0% → 37.3%</strong>
+              <span>Ontario-resident postsecondary students receiving the OSG</span>
+            </div>
+          </article>
+        </div>
+        <p class="text-strip">
+          <strong>From 1 August 2026:</strong> the provincial grant cap falls from 85% to 25% of
+          OSAP funding, so at least 75% must be repaid; private career college students receive no provincial grants;
+          and Ontario's seven-year tuition freeze ends, with increases capped at 2% per year for three years.
+          <sup class="cite">
+            <a href="#ref1">[1]</a>
+            <a href="#ref6">[6]</a>
+            <a href="#ref8">[8]</a>
+          </sup>
+        </p>
+      </section>
+
+      <!-- 4. Long-Term Trend -->
+      <section class="card reveal" id="long-term" aria-labelledby="h-long">
+        <div class="card-head">
+          <h2 class="card-title" id="h-long">Long-Term Trend</h2>
+          <span class="card-kicker">Share of students receiving a grant</span>
+        </div>
+        <div class="chart-legend">
+          <span><i class="dot navy"></i>Historical</span>
+          <span><i class="dot red"></i>FAO projection</span>
+          <span class="legend-note">Students receiving the Ontario Student Grant, 2017-18 to 2028-29</span>
+        </div>
+        <div id="chartTrend" class="chart-lg" role="img"
+          aria-label="Line chart of the share of Ontario-resident postsecondary students receiving the Ontario Student Grant. It rises to 59.0 percent in 2025-26, then is projected to fall to 37.3 percent in 2026-27 and 35.8 percent by 2028-29.">
+        </div>
+        <p class="trend-note">
+          <strong>Reading the trend:</strong> 
+          grant coverage peaked at 72.6% in 2018-19, fell after the 2019 OSAP redesign and the pandemic, and recovered to 59.0% by 2025-26. FAO Ontario projects the 2026
+          grant cap will push coverage down to 
+          <strong>37.3%</strong> in 2026-27 and 
+          <strong>35.8%</strong> by 2028-29 — close to the pandemic-era low, even as enrolment grows.
+          <sup class="cite">
+            <a href="#ref2">[2]</a>
+          </sup></p>
+
+        <p class="card-source">Source: Financial Accountability Office of Ontario, 
+          <em>2026 Spending Plan Review</em>,
+          Figure 4.3; 2026 Ontario Budget and FAO analysis of MCURES and Statistics Canada PSIS data. Shaded area is
+          projected.
+          <sup class="cite">
+            <a href="#ref2">[2]</a>
+          </sup>
+        </p>
+
+      </section>
+
+    </section>
+
+    <!-- Support Information -->
+    <section id="support-information" class="support-section" aria-labelledby="h-support">
+      <h2 class="section-heading" id="h-support">Support Information</h2>
+      <p class="section-lead">What the research says, how the charts were built, and every source behind the numbers.
+      </p>
+
+      <article class="card support-card">
+        <h3>Purpose and research question</h3>
+        <p>Student Forward is a student research project examining how changes to Ontario's Student Assistance Program
+          (OSAP) affect students in the short and long term. This section supports the Impact analysis above by
+          documenting the policy change, the indicators we track, the limits of the data, and the sources used for every
+          figure.
+        </p>
+
+        <p>
+          <strong>Research question:</strong> 
+          how does shifting OSAP funding from non-repayable grants to repayable loans change who receives aid, how much they receive, and how much students will owe after graduation?
+        </p>
+
+        <h3>Short-term impacts (2026-27)</h3>
+
+        <ul>
+          <li>
+            <strong>Grant cap:</strong> 
+            the maximum share of provincial OSAP funding a student can receive as a grant falls from 
+            <strong>85% to 25%</strong> 
+            for programs starting on or after 1 August 2026; at least 75% must be a repayable loan.
+            <sup class="cite">
+              <a href="#ref1">[1]</a>
+              <a href="#ref6">[6]</a>
+            </sup>
+          </li>
+
+          <li>
+            <strong>Same package, more debt:</strong> 
+            in CBC's sample, total aid rises slightly ($9,100 → $9,500),while the grant falls from $3,100 to $2,300 and the loan rises from $6,000 to $7,200.
+            <sup class="cite">
+              <a href="#ref7">[7]</a>
+            </sup>
+          </li>
+
+          <li>
+            <strong>Career colleges cut out:</strong> 
+            private career college students receive no provincial OSAP grants, and OSAP funding for private postsecondary institutions is paused for 2025-26 and 2026-27 during a
+            sector audit.
+            <sup class="cite">
+              <a href="#ref1">[1]</a>
+              <a href="#ref6">[6]</a>
+            </sup>
+          </li>
+
+          <li>
+            <strong>Tuition freeze ends:</strong> 
+            publicly assisted colleges and universities may raise tuition by up to 2% per year for three years.
+            <sup class="cite">
+              <a href="#ref8">[8]</a>
+            </sup>
+          </li>
+
+          <li>
+            <strong>Who feels it first:</strong> 
+            lowest-income students lose the most in absolute dollars because they
+            qualified for the largest grants; university students see the average grant fall about 59% ($4,225 → $1,716)
+            and public college students about 61% ($5,889 → $2,269).
+            <sup class="cite">
+              <a href="#ref2">[2]</a>
+              <a href="#ref7">[7]</a>
+            </sup>
+          </li>
+
+        </ul>
+
+        <h3>Long-term impacts (to 2028-29)</h3>
+        <ul>
+          <li>
+            <strong>Fewer students receive any grant.</strong> FAO Ontario projects OSG coverage at 37.3% in 2026-27,
+            36.4% in 2027-28 and 35.8% in 2028-29 — down from 59.0% in 2025-26.
+            <sup class="cite">
+              <a href="#ref2">[2]</a>
+            </sup>
+          </li>
+          <li>
+            <strong>Grant values stay low.</strong> After the 2026-27 drop, average real OSG per full-time recipient
+            is projected to remain near $1,618 at universities and $2,192 at public colleges through 2028-29; private
+            career college grants fall to zero.
+            <sup class="cite">
+              <a href="#ref2">[2]</a>
+            </sup>
+          </li>
+          <li>
+            <strong>More repayable debt after graduation.</strong> 
+             A larger loan share shifts cost from the province to graduates; 
+             student groups warn this will raise repayment burdens, especially in a soft youth labour
+             market and with provincial loan interest still applied.
+            <sup class="cite">
+              <a href="#ref8">[8]</a>
+            </sup>
+          </li>
+          <li>
+            <strong>Fiscal trade-off.</strong> 
+            The province says OSAP costs reached $2.7 billion in 2025-26 and would have reached $4.1 billion by 2028-29 without reform; the changes were paired with $6.4 billion in new postsecondary funding over four years.
+            <sup class="cite">
+              <a href="#ref1">[1]</a>
+              <a href="#ref8">[8]</a>
+            </sup>
+          </li>
+        </ul>
+
+        <h3>Data notes and limitations</h3>
+        <ul>
+          <li><strong>Application Volume</strong> is measured as the number of Ontario students receiving Canada Student
+            Loans (full- and part-time) in each academic year, from ESDC's CSFA annual reports.
+            <sup class="cite">
+              <a href="#ref3">[3]</a>
+              <a href="#ref4">[4]</a>
+              <a href="#ref5">[5]</a>
+            </sup> It is a recipient count, not the number of applications submitted.</li>
+          <li><strong>Average Award and Long-Term Trend</strong> use FAO Ontario estimates of the Ontario Student Grant
+            (OSG), the largest provincial grant (91.7% of grant funding in 2025-26), in inflation-adjusted 2026-27
+            dollars. 2025-26 values are preliminary as of 9 September 2026; 2026-27 to 2028-29 are projections from the
+            2026 Ontario Budget.
+            <sup class="cite">
+              <a href="#ref2">[2]</a>
+            </sup>
+          </li>
+          <li>
+            <strong>Scope of the cap.</strong> The 25% grant cap applies to the provincial portion of OSAP. Federal
+            Canada Student Grants are separate and are not affected by the provincial change.
+            <sup class="cite">
+              <a href="#ref6">[6]</a>
+            </sup>
+          </li>
+          <li>
+            <strong>Averages mask variation.</strong> Individual awards depend on household income, program, course
+            load, marital status and institution. Ontario-wide figures cannot predict any one student's assessment; use
+            the official OSAP estimator for individual cases.
+            <sup class="cite">
+              <a href="#ref6">[6]</a>
+            </sup>
+          </li>
+          <li>
+            <strong>Revision risk.</strong> 2026-27 outcomes depend on final enrolment, take-up and year-end data;
+            historical values may be restated.
+          </li>
+        </ul>
+
+        <h3>References</h3>
+        <ol class="refs">
+          <li id="ref1">
+            <span class="ref-title">Government of Ontario. (2026, February 12).</span> 
+            <em>Ontario Investing $6.4 Billion to Support Postsecondary Sector's Long-Term Success and Sustainability</em> [News release].
+            Ontario Newsroom.<br>
+            <a href="https://news.ontario.ca/en/release/1007034/ontario-investing-64-billion-to-support-postsecondary-sectors-long-term-success-and-sustainability"
+              target="_blank"
+              rel="noopener">https://news.ontario.ca/en/release/1007034/ontario-investing-64-billion-to-support-postsecondary-sectors-long-term-success-and-sustainability</a>
+          </li>
+          <li id="ref2">
+            <span class="ref-title">Financial Accountability Office of Ontario. (2026).</span> 
+            <em>Ministry of Colleges, Universities, Research Excellence and Security: 2026 Spending Plan Review</em> 
+            (Chapter 4, Student Financial Assistance Programs; Figures 4.3-4.5).<br>
+            <a href="https://fao-on.org/en/report/estimates-2026-mcures" target="_blank"
+              rel="noopener">https://fao-on.org/en/report/estimates-2026-mcures</a>
+          </li>
+          <li id="ref3">
+            <span class="ref-title">Employment and Social Development Canada. (2024).</span> 
+            <em>Canada Student Financial Assistance Program Annual Report 2021 to 2022</em> (Table 2A: Canada Student Loans — number of
+            recipients).<br>
+            <a href="https://www.canada.ca/en/employment-social-development/programs/canada-student-loans-grants/reports/csfa-annual-2021-2022.html"
+              target="_blank"
+              rel="noopener">https://www.canada.ca/en/employment-social-development/programs/canada-student-loans-grants/reports/csfa-annual-2021-2022.html</a>
+          </li>
+          <li id="ref4">
+            <span class="ref-title">Employment and Social Development Canada. (2025).</span> 
+            <em>Canada Student Financial Assistance Program Annual Report 2023 to 2024</em> 
+            (Table 2A: Canada Student Loans — number of recipients).<br>
+            <a href="https://www.canada.ca/en/employment-social-development/programs/canada-student-loans-grants/reports/csfa-annual-2023-2024.html"
+              target="_blank"
+              rel="noopener">https://www.canada.ca/en/employment-social-development/programs/canada-student-loans-grants/reports/csfa-annual-2023-2024.html</a>
+          </li>
+          <li id="ref5">
+            <span class="ref-title">Employment and Social Development Canada. (2026).</span> 
+            <em>Canada Student Financial Assistance Program Annual Report 2024 to 2025</em> 
+            (Table 2A: Canada Student Loans — number of recipients).<br>
+            <a href="https://www.canada.ca/en/employment-social-development/programs/canada-student-loans-grants/reports/csfa-annual-2024-2025.html"
+              target="_blank"
+              rel="noopener">https://www.canada.ca/en/employment-social-development/programs/canada-student-loans-grants/reports/csfa-annual-2024-2025.html</a>
+          </li>
+          <li id="ref6">
+            <span class="ref-title">Government of Ontario. (2026).</span> 
+            <em>Learn about OSAP</em> 
+            (What's new; OSAP pause for private postsecondary institutions).<br>
+            <a href="https://www.ontario.ca/page/learn-about-osap" target="_blank"
+              rel="noopener">https://www.ontario.ca/page/learn-about-osap</a>
+          </li>
+          <li id="ref7">
+            <span class="ref-title">Snisarenko, A. (2026, May 11).</span> 
+            <em>Ontario just updated its OSAP calculator. See how the cuts might affect you.</em> CBC News.<br>
+            <a href="https://www.cbc.ca/lite/story/9.7195406" target="_blank"
+              rel="noopener">https://www.cbc.ca/lite/story/9.7195406</a>
+          </li>
+          <li id="ref8">
+            <span class="ref-title">CBC News. (2026, August 25).</span> 
+            <em>Students brace for debt, reconsider studies as OSAP cuts take effect.</em><br>
+            <a href="https://www.cbc.ca/news/canada/toronto/osap-cuts-students-brace-for-debt-9.7319328" target="_blank"
+              rel="noopener">https://www.cbc.ca/news/canada/toronto/osap-cuts-students-brace-for-debt-9.7319328</a>
+          </li>
+          <li id="ref9">
+            <span class="ref-title">CBC News. (2026, June 5).</span> 
+            <em>Ontario spent $465M more on OSAP last year. 95% of that went to private career college students, docs show.</em><br>
+            <a href="https://www.cbc.ca/news/canada/toronto/osap-growth-mostly-from-career-college-students-9.7225149"
+              target="_blank"
+              rel="noopener">https://www.cbc.ca/news/canada/toronto/osap-growth-mostly-from-career-college-students-9.7225149</a>
+          </li>
+        </ol>
+
+        <div class="back-row">
+          <a class="btn btn-ghost" href="#data-visualization">
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 13V3M4 7l4-4 4 4" 
+               stroke="currentColor"
+               stroke-width="1.6" 
+               stroke-linecap="round"
+               stroke-linejoin="round" />
+            </svg>
+            Back to the data
+          </a>
+          <a class="btn btn-ghost" href="#top">
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M10 3L5 8l5 5" 
+               stroke="currentColor" 
+               stroke-width="1.6" 
+               stroke-linecap="round"
+               stroke-linejoin="round" />
+            </svg>
+            Back to the analysis
+          </a>
+        </div>
+      </article>
+    </section>
+
+  </main>
+
+  <button class="back-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+
+  <footer class="footer">
+    <!--footer logo-->
+    <div class="footer-logo">
+      <a href="index.html">
+        <img src="images/Student_Forward_Logo.png" alt="A logo of Student Forward">
+      </a>
+    </div>
+
+    <!--footer navigation-->
+    <nav class="footer-nav" aria-label="Footer Navigation">
+      <a href="index.html">Home</a>
+      <a href="osap-history.html">OSAP History</a>
+      <a href="impact.html">Impact</a>
+      <a href="resources.html">Resources</a>
+      <a href="calculator.html">Calculator</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </footer>
+
+  <script src="javascript/echarts.min.js"></script>
+  <script src="javascript/charts.js"></script>
+  <script src="javascript/views.js"></script>
+</body>
+
+</html>

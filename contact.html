@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+
+    <!--css-->
+    <link rel="stylesheet" href="css/contact.css">
+    <!--font family: Raleway and Bodoni Moda-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap" rel="stylesheet">
+
+    <!--icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+
+
+<body>
+    <!--navigation-->
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="images/Student_Forward_Logo.png" alt="A logo of Student Forward">
+        </a>
+
+        <!-- Hamburger Menu Button-->
+         <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+         </button>
+
+        <nav id="nav-menu" aria-label="Main Navigation">
+           <a href="index.html">Home</a>
+           <a href="osap-history.html">OSAP History</a>
+           <a href="impact.html">Impact</a>
+           <a href="resources.html">Resources</a>
+           <a href="calculator.html">Calculator</a>
+           <a href="contact.html" class="active" aria-current="page">Contact</a>
+        </nav>
+    </header>
+
+
+
+
+    <main>
+        <!--contact us section-->
+        <section class="contact-us">
+            <h1>Contact Us</h1>
+            <h2>We'd Love to Hear From You</h2>
+            <p>Have questions about OSAP, financial aid resources, or the information presented on our website? Feel free to reach out to us. We welcome your questions, feedback, and suggestions.</p>
+
+            <img src="images/group2-osap-student-forward-team-photo.JPG" alt="Group 2 members of OSAP Student Forward, team group photograph">
+
+            <!-- contact information for the student project-->
+            <div class="contact-details">
+                <h3>Our Contact Information</h3>
+                <p>Email: contact@studentforward-osap.ca</p>
+                <p>Phone: +1 (416)555-2826</p>
+                <p>Address: 123 Learning Avenue, Toronto, ON M1C 1A4, Canada</p>
+            </div>
+        </section>
+
+        <!--get in touch section-->
+        <section class="get-in-touch">
+            <h2>Get in Touch</h2>
+            <p class="intro-text"> Whether you would like to learn more about OSAP policy changes, share your experiences with student financial aid, or provide feedback on our website, we are here to listen.</p>
+            <p class="intro-text"> Please fill out the form below and let us know how we can help.</p>
+
+            <!--contact-form divison-->
+            <div class="form-card">
+                <h3>Send Us a Message</h3>
+                <p class="required-note">Fields marked with * are required.</p>
+                
+                <!--fullname-->
+                <form action="#" method="get" id="contactForm">
+                    <div class="form-group">
+                        <label for="fullName">Full Name<span class="required">*</span></label>
+                        <input type="text" id="fullName" name="fullName" placeholder="Enter your full name">
+                        <!--error message for name-->
+                        <span id="name-error" class="error"></span>
+                    </div>
+
+                    <!--email-->
+                    <div class="form-group">
+                        <label for="email">Email Address<span class="required">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email address">
+                        <!--error message for email-->
+                        <span id="email-error" class="error"></span>
+                    </div>
+
+                    <!--select list: choose your subject-->
+                    <div class="form-group">
+                        <label for="subject">Subject<span class="required">*</span></label>
+                        <select name="subject" id="subject">
+                            <option value="" disabled selected>Select a subject</option>
+                            <option value="osap">OSAP Policy Questions</option>
+                            <option value="aid">Financial Aid Resources</option>
+                            <option value="experiences">Student Experiences</option>
+                            <option value="feedback">Website Feedback</option>
+                            <option value="general">General Inquiry</option>
+                        </select>
+                        <!--error message for subject-->
+                        <span id="subject-error" class="error"></span>
+                    </div>
+
+                    <!--message field-->
+                    <div class="form-group">
+                        <label for="message">Your Message<span class="required">*</span></label>
+                        <textarea name="message" id="message" rows="8" placeholder="Write your message here..."></textarea>
+                        <!--error message for message-->
+                        <span id="message-error" class="error"></span>
+                    </div>
+
+
+                    <!--submit button-->
+                    <button type="submit" class="send-btn">Send Message</button>
+
+                </form>
+
+
+
+                <!--disclaimer-->
+                <div class="notice">
+                    <h4>Important Notice</h4>
+                    <p>This website is an educational student project and is not affiliated with the Ontario government or the official OSAP program. We do not provide official financial aid decisions or application services. For official OSAP information, please visit the Ontario government's website.</p>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+        <!--back to top button-->
+        <button class="back-top" aria-label="Back to top">
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+    </main>
+
+    <!--footer-->
+    <!--back to top button-->
+        <button class="back-top" aria-label="Back to top">
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+
+
+    <footer class="footer">
+        <!--footer logo-->
+        <div class="footer-logo">
+            <a href="index.html">
+                <img src="images/Student_Forward_Logo.png" alt="A logo of Student Forward">
+            </a>
+        </div>
+        
+        <!--footer navigation-->
+        <nav class="footer-nav" aria-label="Footer Navigation">
+            <a href="index.html">Home</a>
+            <a href="osap-history.html">OSAP History</a>
+            <a href="impact.html">Impact</a>
+            <a href="resources.html">Resources</a>
+            <a href="calculator.html">Calculator</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </footer>
+
+
+
+
+
+
+
+
+    <!--js-->
+    <script src="javascript/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,768 @@
+/* General Styles
+   Set the basic layout and colors for the website.
+   Use Raleway for body text and Bodoni 72 for headings.
+   Enable smooth scrolling when navigating between sections. */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f7f5f0;
+    color: #23344f;
+    font-family: 'Raleway';
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: 'Bodoni 72';
+}
+
+button,
+input,
+textarea,
+label,
+output {
+    font-family: 'Raleway';
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+
+/* Navigation Bar */
+.header {
+    position: relative;
+    width: 100%;
+    background-color: #24344B;
+}
+
+.logo {
+    position: absolute;
+    top: 0;
+    left: 30px;
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+
+}
+
+.logo img {
+    width: 140px;
+    height: auto;
+    display: block;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 70px;
+    gap: 20px;
+    padding: 0 30px 0 120px;
+}
+
+nav a {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: white;
+    text-decoration: none;
+    padding: 6px 15px;
+    border-radius: 10px;
+    white-space: nowrap;
+    transition: background-color 0.3s ease;
+}
+
+nav a.active {
+    background-color: #A3433E;
+
+}
+
+nav a:hover {
+    background-color: #A3433E;
+}
+
+/* Hamburger Button - Hidden on Desktop */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 45px;
+    height: 45px;
+}
+
+
+.menu-toggle span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    margin: 6px auto;
+    background-color: white;
+    border-radius: 3px;
+    transition: 0.3s ease;
+}
+
+
+/* Hamburger Button - Hidden on Desktop */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 45px;
+    height: 45px;
+}
+
+
+.menu-toggle span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    margin: 6px auto;
+    background-color: white;
+    border-radius: 3px;
+    transition: 0.3s ease;
+}
+
+
+/* Responsive Design - Tablet */
+/* Screen width: 768px - 1023px */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    .header {
+        min-height: 70px;
+    }
+
+    /* Show Hamburger Button */
+    .menu-toggle {
+        display: block;
+        position: absolute;
+        right: 30px;
+        top: 12px;
+    }
+
+    /* Hide Navigation by Default */
+    .header nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        height: auto;
+        background-color: #24344B;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 15px 20px;
+        gap: 5px;
+        box-sizing: border-box;
+        z-index: 1000;
+    }
+
+    /* Show Navigation When Clicked */
+    .header nav.active {
+        display: flex;
+    }
+
+    /* Navigation Links */
+    .header nav a {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+        padding: 12px 15px;
+    }
+}
+
+
+
+
+
+
+/* Responsive Design - Mobile */
+/* Screen width: 767px and below */
+@media screen and (max-width: 767px) {
+    .header {
+        min-height: 65px;
+    }
+
+    /* Smaller Logo */
+    .logo {
+        left: 15px;
+        height: 65px;
+    }
+
+    .logo img {
+        width: 115px;
+    }
+
+
+    /* Show Hamburger Button */
+    .menu-toggle {
+        display: block;
+        position: absolute;
+        right: 15px;
+        top: 10px;
+    }
+
+    /* Hide Navigation by Default */
+    .header nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        height: auto;
+        background-color: #24344B;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 12px 15px;
+        gap: 5px;
+        box-sizing: border-box;
+        z-index: 1000;
+    }
+
+    /* Show Navigation When Clicked */
+    .header nav.active {
+        display: flex;
+    }
+
+    /* Navigation Links */
+    .header nav a {
+        width: 100%;
+        box-sizing: border-box;
+        font-size: 17px;
+        text-align: center;
+        padding: 12px;
+    }
+}
+
+
+
+
+/* Page Introduction setting*/
+.page-content {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 40px 30px 70px;
+}
+
+.page-intro h1 {
+    font-size: 44px;
+    margin: 0 0 15px;
+    font-family: 'Bodoni 72';
+}
+
+.page-intro p {
+    font-size: 18px;
+    color: #4c5972;
+    font-family: 'Raleway';
+}
+
+.page-intro hr {
+    border: none;
+    border-top: 2px solid #344b76;
+    margin: 25px 0 35px;
+}
+
+
+
+/* Calculator Layout */
+.calculator-layout {
+    display: flex;
+    align-items: stretch;
+    gap: 25px;
+}
+
+
+/* Two Main Cards */
+.form-card,
+.result-card {
+    width: 50%;
+    background-color: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 18px #00000015;
+}
+
+.form-card>h2 {
+    font-size: 26px;
+    margin: 0 0 20px;
+    color: #23344f;
+}
+
+
+
+
+
+/* Calculator Heading */
+.calculator-heading {
+    background-color: #e9eefb;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.calculator-heading i {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.calculator-heading h2 {
+    font-size: 25px;
+    margin: 5px 0 10px;
+}
+
+.calculator-heading p {
+    font-size: 15px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+
+
+
+
+/* Calculator Input Rows */
+.form-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.form-row i {
+    width: 45px;
+    padding: 12px;
+    background-color: #e9eefb;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.form-row label {
+    flex: 1;
+    font-size: 15px;
+}
+
+.money-input {
+    width: 135px;
+    padding: 10px;
+    border: 1px solid #aab5c5;
+    border-radius: 6px;
+    font-size: 16px;
+    color: #23344f;
+    background-color: white;
+    font-family: 'Raleway';
+}
+
+.money-input:focus {
+    outline: 2px solid #426bb2;
+}
+
+
+
+
+/* Calculator Buttons */
+.form-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.form-buttons button {
+    padding: 14px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+/* Submit button takes more space and uses a red background */
+.form-buttons button[type="submit"] {
+    flex: 2;
+    background-color: #a3262c;
+    color: white;
+    border: none;
+}
+
+.form-buttons button[type="submit"]:hover {
+    background-color: #87262c;
+}
+
+/* Reset button takes less space and uses a white background */
+.form-buttons button[type="reset"] {
+    flex: 1;
+    background-color: white;
+    color: #23344f;
+    border: 1px solid #23344f;
+}
+
+.form-buttons button[type="reset"]:hover {
+    background-color: #e9eefb;
+}
+
+.form-divider {
+    border: none;
+    border-top: 1px solid #c5ceda;
+    margin: 20px 0;
+}
+
+
+
+
+
+/* Result Card */
+.result-title {
+    background-color: #23344f;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+/* Results */
+.result-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 22px 15px;
+    border-bottom: 1px solid #d8deea;
+    font-size: 24px;
+    font-weight: 1000;
+}
+
+.result-row output {
+    font-weight: bold;
+    font-size: 21px;
+}
+
+
+.Estimate-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 22px 15px;
+    border-bottom: 1px solid #d8deea;
+    font-size: 24px;
+    font-weight: 1000;
+    background-color: #ffffff;
+    color: #932a31;
+    border-bottom: none;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.Estimate-row output {
+    font-family: 'Raleway';
+    font-weight: bold;
+    font-size: 21px;
+}
+
+
+
+/*Funding Coverage - Progress Bar*/
+.funding-coverage {
+    margin-top: 15px;
+    padding: 20px;
+    background-color: #f1f5fa;
+    border-radius: 10px;
+}
+
+.funding-coverage h3 {
+    color: #23344f;
+    font-size: 22px;
+}
+
+
+.progress-bar {
+    background-color: #f3cacc;
+    height: 15px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#coverage-bar {
+    background-color: #1c2e4b;
+    width: 0%;
+    height: 100%;
+    transition: 0.3s;
+}
+
+
+
+/* Font Settings for Numeric Values */
+.money-input,
+.result-row output,
+.Estimate-row output,
+#coverage-percent {
+    font-family: 'Raleway';
+    font-variant-numeric: lining-nums tabular-nums;
+}
+
+
+
+/* Resource button Section */
+.resource-section {
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+.resource-section h3 {
+    font-family: 'Bodoni 72';
+    font-size: 22px;
+    color: #23344f;
+    margin: 0 0 15px;
+}
+
+.resource-button {
+    display: inline-block;
+    background-color: #a3262c;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-family: 'Raleway';
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.resource-button:hover {
+    background-color: #81252b;
+}
+
+
+
+
+
+/* Back-to-top floating button: fixed keeps it stuck at the bottom-right of the viewport
+display: none hides it by default; flex centers the up arrow icon inside the circle */
+.back-top {
+   position: fixed;
+   bottom: 20px;
+   right: 20px;
+   background-color: #24344B;
+   color: #FFFFFF;
+   border: none;
+   border-radius: 50%;
+   width: 50px;
+   height: 50px;
+   display: none;
+   justify-content: center;
+   align-items: center;
+   cursor: pointer;
+   transition: background-color 0.3s ease;
+   z-index: 999;
+   border: 2px solid #FFFFFF;
+
+
+}
+
+
+/* Hover state: change button background colour when the mouse hovers over it */
+.back-top:hover{
+   background-color: #A3433E;
+}
+
+
+/* Set size for the Font Awesome upward arrow icon */
+.fa-arrow-up{
+   font-size: 25px;
+   color: #FFFFFF;
+}
+
+#back-to-top:hover {
+    background-color: var(--red);
+    transform: translateY(-4px);
+}
+/* Hide elements when the hidden attribute is applied */
+[hidden] {
+    display: none !important;
+}
+
+
+
+/* Footer Section */
+.footer {
+    position: relative;
+    background-color: #24344B;
+    padding: 15px 40px 50px;
+    text-align: center;
+    font-family: 'Raleway', sans-serif;
+}
+
+
+/*footer logo*/
+.footer-logo img {
+    width: 220px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+
+/*footer navigation*/
+.footer-nav {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 10px;
+    padding: 0;
+    margin-top: 10px;
+    text-align: center;
+}
+
+
+.footer-nav a {
+    color: #F4F2ED;
+    font-size: 20px;
+    font-weight: 400;
+    text-decoration: none;
+    padding: 0;
+}
+
+
+.footer-nav a:hover {
+    background-color: transparent;
+    text-decoration: underline;
+}
+
+
+
+
+/* Responsive design: Desktop breakpoint: screen width 1024px or wider, use base styles above */
+/* Responsive design: Tablet breakpoint: screen width between 768px and 1023px */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+
+    /* Footer links: 2 columns * 3 rows */
+    .footer-nav {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+    .calculator-layout {
+        flex-direction: column;
+    }
+
+    .form-card,
+    .result-card {
+        width: 100%;
+    }
+
+    .page-content {
+        padding: 40px 25px 60px;
+    }
+
+    .form-row label {
+        font-size: 16px;
+    }
+
+    .page-content {
+        padding-top: 110px;
+    }
+}
+
+
+/* Responsive design: Mobile breakpoint: screen width 767px or smaller */
+@media screen and (max-width: 767px) {
+
+    /* Footer links: 2 columns * 3 rows, smaller font */
+    .footer-nav {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        gap: 8px;
+    }
+
+    .footer-nav a {
+        font-size: 16px;
+    }
+
+    .calculator-layout {
+        flex-direction: column;
+    }
+
+    .form-card,
+    .result-card {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .page-content {
+        padding: 30px 15px;
+    }
+
+    .page-intro h1 {
+        font-size: 32px;
+    }
+
+    .calculator-heading {
+        padding: 15px;
+    }
+
+    .calculator-heading h2 {
+        font-size: 23px;
+    }
+
+    .form-row {
+        gap: 8px;
+    }
+
+    .form-row i {
+        width: 35px;
+        padding: 8px;
+        font-size: 16px;
+    }
+
+    .form-row label {
+        font-size: 14px;
+    }
+
+    .money-input {
+        width: 90px;
+        padding: 8px;
+    }
+
+    .form-buttons {
+        gap: 10px;
+    }
+
+    .form-buttons button {
+        padding: 12px 8px;
+        font-size: 14px;
+    }
+
+    .result-row,
+    .Estimate-row {
+        font-size: 17px;
+        padding: 18px 10px;
+    }
+
+    .result-row output,
+    .Estimate-row output {
+        font-size: 17px;
+    }
+
+    .funding-coverage {
+        padding: 15px;
+    }
+
+    .page-content {
+        padding-top: 110px;
+    }
+}

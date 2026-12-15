@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="css/calculator.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+       <a href="index.html" class="logo">
+           <img src="images/Student_Forward_Logo.png" alt="A logo of Student Forward">
+       </a>
+
+       <!-- Hamburger Menu Button-->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+           <span></span>
+           <span></span>
+           <span></span>
+        </button>
+
+       <nav id="nav-menu" aria-label="Main Navigation">
+          <a href="index.html">Home</a>
+          <a href="osap-history.html">OSAP History</a>
+          <a href="impact.html">Impact</a>
+          <a href="resources.html">Resources</a>
+          <a href="calculator.html" class="active" aria-current="page">Calculator</a>
+          <a href="contact.html">Contact</a>
+       </nav>
+   </header>
+
+
+    <main class="page-content">
+        <section class="page-intro">
+            <h1>Plan your school year</h1>
+            <p>Estimate your annual education costs and see the funding gap you may need to plan for.</p>
+            <hr>
+        </section>
+
+        <div class="calculator-layout">
+            <section class="form-card">
+
+                <section class="calculator-left">
+                    <div class="calculator-heading">
+                        <i class="fa-solid fa-calculator" style="color: rgb(35, 59, 98);"></i>
+                        <h2>Education Cost Calculator</h2>
+                        <p>Enter your estimated annual expenses and expected income.</p>
+                    </div>
+
+                    <form class="estimate-form">
+                        <div class="form-row">
+                            <i class="fa-solid fa-graduation-cap" style="color: rgb(35, 59, 98);"></i>
+                            <label for="tuition">Tuition &amp; fees</label>
+                            <input id="tuition" class="money-input" type="number" min="0" placeholder="0">
+                        </div>
+
+                        <div class="form-row">
+                            <i class="fa-solid fa-book" style="color: rgb(35, 59, 98);"></i>
+                            <label for="books">Books &amp; supplies</label>
+                            <input id="books" class="money-input" type="number" min="0" placeholder="0">
+                        </div>
+
+                        <div class="form-row">
+                            <i class="fa-solid fa-house" style="color: rgb(35, 59, 98);"></i>
+                            <label for="housing">Housing</label>
+                            <input id="housing" class="money-input" type="number" min="0" placeholder="0">
+                        </div>
+
+                        <div class="form-row">
+                            <i class="fa-solid fa-utensils" style="color: rgb(35, 59, 98);"></i>
+                            <label for="food">Food &amp; transportation</label>
+                            <input id="food" class="money-input" type="number" min="0" placeholder="0">
+                        </div>
+
+                        <div class="form-row">
+                            <i class="fa-solid fa-ellipsis" style="color: rgb(35, 59, 98);"></i>
+                            <label for="other">Other expenses</label>
+                            <input id="other" class="money-input" type="number" min="0" placeholder="0">
+                        </div>
+
+                        <hr class="form-divider">
+
+                        <div class="form-row">
+                            <i class="fa-solid fa-wallet" style="color: rgb(8, 124, 105);"></i>
+                            <label for="income">Expected income</label>
+                            <input id="income" class="money-input" type="number" min="0" placeholder="0">
+                        </div>
+
+                        <div class="form-row">
+                            <i class="fa-solid fa-users" style="color: rgb(8, 124, 105);"></i>
+                            <label for="savings">Savings &amp; family support</label>
+                            <input id="savings" class="money-input" type="number" min="0" placeholder="0">
+                        </div>
+
+                        <div class="form-row">
+                            <i class="fa-solid fa-hand-holding-dollar" style="color: rgb(8, 124, 105);"></i>
+                            <label for="osap">Estimated OSAP funding</label>
+                            <input id="osap" class="money-input" type="number" min="0" placeholder="0">
+                        </div>
+
+                        <div class="form-buttons">
+                            <button type="reset"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+                            <button type="submit"><i class="fa-solid fa-calculator"></i> Calculate my estimate</button>
+                        </div>
+                    </form>
+                </section>
+            </section>
+
+            <section class="result-card">
+                <h2 class="result-title">Your estimate</h2>
+
+                <div class="result-row">
+                    <span>Total costs</span>
+                    <output id="total-costs">—</output>
+                </div>
+
+                <div class="result-row">
+                    <span>Available funding</span>
+                    <output id="available-funding">—</output>
+                </div>
+
+                <div class="Estimate-row">
+                    <span>Estimated funding gap</span>
+                    <output id="funding-gap">—</output>
+                </div>
+
+                <div class="funding-coverage">
+                    <h3>Funding Coverage</h3>
+                    <p>Costs covered: <span id="coverage-percent">0%</span></p>
+                    <div class="progress-bar">
+                        <div id="coverage-bar"></div>
+                    </div>
+                </div>
+
+                <div class="resource-section">
+                    <h3>Need more financial support?</h3>
+                    <a href="resources.html" class="resource-button">Explore Resources →</a>
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+     <footer class="footer">
+       <!--footer logo-->
+       <div class="footer-logo">
+           <a href="index.html">
+               <img src="images/Student_Forward_Logo.png" alt="A logo of Student Forward">
+           </a>
+       </div>
+      
+       <!--footer navigation-->
+       <nav class="footer-nav" aria-label="Footer Navigation">
+           <a href="index.html">Home</a>
+           <a href="osap-history.html">OSAP History</a>
+           <a href="impact.html">Impact</a>
+           <a href="resources.html">Resources</a>
+           <a href="calculator.html">Calculator</a>
+           <a href="contact.html">Contact</a>
+       </nav>
+   </footer>
+
+
+    <button class="back-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+
+    <script src="javascript/calculator.js"></script>
+</body>
+</html>

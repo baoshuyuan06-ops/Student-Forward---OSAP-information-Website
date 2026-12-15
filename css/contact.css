@@ -1,0 +1,658 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/*navigation*/
+.header {
+    position: fixed;
+    width: 100%;
+    background-color: #24344B;
+    z-index: 999;
+    
+}
+
+.logo {
+    position: absolute;
+    top: 0;
+    left: 30px;
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+
+}
+
+.logo img {
+    width: 140px;
+    height: auto;
+    display: block;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 70px;
+    gap: 20px;
+    padding: 0 30px 0 120px;
+}
+
+nav a {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: white;
+    text-decoration: none;
+    padding: 6px 15px;
+    border-radius: 10px;
+    white-space: nowrap;
+    transition: background-color 0.3s ease;
+}
+
+nav a.active {
+    background-color: #A3433E;
+
+}
+
+nav a:hover {
+    background-color: #A3433E;
+}
+
+/* Hamburger Button - Hidden on Desktop */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 45px;
+    height: 45px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    margin: 6px auto;
+    background-color: white;
+    border-radius: 3px;
+    transition: 0.3s ease;
+}
+
+/* Hamburger Button - Hidden on Desktop */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 45px;
+    height: 45px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    margin: 6px auto;
+    background-color: white;
+    border-radius: 3px;
+    transition: 0.3s ease;
+}
+
+
+
+/* Responsive Design - Tablet */
+/* Screen width: 768px - 1023px */
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+
+    .header {
+        min-height: 70px;
+    }
+
+    /* Show Hamburger Button */
+
+    .menu-toggle {
+        display: block;
+        position: absolute;
+        right: 30px;
+        top: 12px;
+    }
+
+    /* Hide Navigation by Default */
+
+    .header nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+
+        width: 100%;
+        height: auto;
+
+        background-color: #24344B;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        padding: 15px 20px;
+        gap: 5px;
+
+        box-sizing: border-box;
+        z-index: 1000;
+    }
+
+    /* Show Navigation When Clicked */
+
+    .header nav.active {
+        display: flex;
+    }
+
+    /* Navigation Links */
+
+    .header nav a {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+        padding: 12px 15px;
+    }
+}
+
+
+
+/* Responsive Design - Mobile */
+/* Screen width: 767px and below */
+
+@media screen and (max-width: 767px) {
+
+    .header {
+        min-height: 65px;
+    }
+
+    /* Smaller Logo */
+
+    .logo {
+        left: 15px;
+        height: 65px;
+    }
+
+    .logo img {
+        width: 115px;
+    }
+
+    /* Show Hamburger Button */
+
+    .menu-toggle {
+        display: block;
+        position: absolute;
+        right: 15px;
+        top: 10px;
+    }
+
+    /* Hide Navigation by Default */
+
+    .header nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+
+        width: 100%;
+        height: auto;
+
+        background-color: #24344B;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        padding: 12px 15px;
+        gap: 5px;
+
+        box-sizing: border-box;
+        z-index: 1000;
+    }
+
+    /* Show Navigation When Clicked */
+
+    .header nav.active {
+        display: flex;
+    }
+
+    /* Navigation Links */
+
+    .header nav a {
+        width: 100%;
+        box-sizing: border-box;
+        font-size: 17px;
+        text-align: center;
+        padding: 12px;
+    }
+}
+
+
+
+
+
+
+/* Set global page font, background and text colour
+   overflow-x: hidden stops unwanted horizontal side scrolling
+   padding-bottom adds empty space at the very bottom of the page */
+body{
+    font-family: Raleway;
+    background-color: #F4F2ED;
+    color: black;
+    overflow-x: hidden;
+}
+
+
+/*add some gaps between the navbar and contact-us section, avoiding overlapping*/
+main{
+    padding-top: 65px;
+}
+
+
+
+/* Contact us top section: intro + image + contact info */
+.contact-us {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+/* Main page heading */
+.contact-us h1 {
+    font-size: 36px;
+    font-weight: 900;
+    margin-bottom:10px;
+}
+
+/* Sub heading */
+.contact-us h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* General paragraph text */
+.contact-us p {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.5;
+    max-width: 800px;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+
+/* styling team image */
+.contact-us img {
+    width:100%;
+    height: auto;
+    display:block;
+    object-fit: cover;
+    margin-bottom: 30px;
+    box-shadow: 10px 10px 8px rgb(111, 111, 111);
+}
+/*add hover effect to the image: the opacity of image will lower when you hover it*/
+.contact-us img{
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+.contact-us img:hover{
+    opacity: 0.65;
+}
+
+/* Contact information sidebar block
+Purpose: Display email, phone, address with border */
+.contact-details {
+    margin-top:20px;
+    padding: 20px;
+    border-left: 4px solid #24344B;
+}
+
+.contact-details h3 {
+    font-size:22px;
+    font-weight:900;
+    margin-bottom:12px;
+}
+
+.contact-details p {
+    margin:6px 0;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+/* Get in Touch section: Wrapper for intro text and  white form card */
+.get-in-touch {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.get-in-touch h2 {
+   font-size: 28px;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+/* Intro paragraph above the form card */
+.intro-text{
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* White form card container: Group all form elements together in one white box with shadow */
+.form-card{
+    max-width: 700px;
+    margin: 40px auto 0;
+    padding: 35px;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 10px 8px 6px rgb(111, 111, 111);
+    box-sizing: border-box;
+}
+
+
+.form-card h3 {
+    font-size: 22px;
+    font-weight: 900;
+    margin-bottom: 22px;
+}
+
+/* Small note explaining required asterisk */
+.required-note {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+/* Form group: label + input + error message as one unit */
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+/* asterisk for required fields */
+.required {
+    color: #000000;
+    font-size: 20px;
+}
+
+/* Shared style for input, select, textarea and set to full width for a consistent form layout*/
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 16px;
+    font-family: inherit;
+    border: 1.5px solid #000000;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+    box-sizing: border-box;
+}
+
+
+
+/* Textarea only allow vertical resize */
+.form-group textarea {
+    resize: vertical;
+}
+
+
+/* Error message style: red text displayed under each invalid field */
+.error{
+    color:#A3433E; 
+    display: block; 
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+
+/* Submit button style: Dark navy primary button with hover transition */
+.send-btn {
+    width: 100%;
+    padding: 14px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #FFFFFF;
+    background-color: #24344B;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Button hover effect: change to red */
+.send-btn:hover {
+    background-color: #A3433E;
+}
+
+/* Disclaimer notice at bottom inside form card */
+.notice {
+    margin-top: 30px;
+}
+
+.notice h4 {
+    font-size: 20px;
+    font-weight: 900;
+    margin-bottom: 6px;
+}
+
+.notice p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+
+/*footer*/
+
+.footer {
+    position: relative;
+    background-color: #24344B;
+    padding: 15px 40px 50px;
+    text-align: center;
+    font-family: 'Raleway', sans-serif;
+}
+
+
+/*footer logo*/
+
+.footer-logo img {
+    width: 220px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+
+/*footer navigation*/
+
+.footer-nav {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 10px;
+    padding: 0;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.footer-nav a {
+    color: #F4F2ED;
+    font-size: 20px;
+    font-weight: 400;
+    text-decoration: none;
+    padding: 0;
+}
+
+.footer-nav a:hover {
+    background-color: transparent;
+    text-decoration: underline;
+}
+
+
+/*smooth scrolling*/
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* Responsive design: Desktop breakpoint: screen width 1024px or wider, use base styles above */
+
+
+
+/* Responsive design: Tablet breakpoint: screen width between 768px and 1023px */
+@media screen and (min-width: 768px) and (max-width: 1023px){
+     /* Footer links: 2 columns * 3 rows */
+    .footer-nav {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+
+}
+
+
+/* Responsive design: Mobile breakpoint: screen width 767px or smaller */
+@media screen and (max-width: 767px) {
+
+    /* Footer links: 2 columns * 3 rows, smaller font */
+    .footer-nav {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        gap: 8px;
+    }
+
+    .footer-nav a {
+        font-size: 16px;
+    }
+
+}
+
+
+
+
+
+
+
+/* Back-to-top floating button: fixed keeps it stuck at the bottom-right of the viewport
+display: none hides it by default; flex centers the up arrow icon inside the circle */
+.back-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #24344B;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    z-index: 999;
+    border: 2px solid #FFFFFF;
+
+}
+
+/* Hover state: change button background colour when the mouse hovers over it */
+.back-top:hover{
+    background-color: #A3433E;
+}
+
+/* Set size for the Font Awesome upward arrow icon */
+.fa-arrow-up{
+    font-size: 25px;
+    color: #FFFFFF;
+}
+
+
+/* Responsive design: Desktop breakpoint: screen width 1024px or wider, use base styles above */
+
+/* Responsive design: Tablet breakpoint: screen width between 768px and 1023px */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    .contact-us h1 {
+        font-size: 28px;
+    }
+    .contact-us h2 {
+        font-size: 20px;
+    }
+    .contact-us p,
+    .intro-text {
+        font-size: 16px;
+    }
+    .form-card {
+        padding: 25px;
+    }
+    .form-card h3 {
+        font-size: 20px;
+    }
+
+    .notice h4 {
+        font-size: 18px;
+    }
+
+}
+
+/* Responsive design: Mobile breakpoint: screen width 767px or smaller */
+@media screen and (max-width: 767px) {
+    .contact-us,
+    .get-in-touch {
+        margin: 30px auto;
+    }
+    .contact-us h1 {
+        font-size: 24px;
+    }
+    .contact-us h2 {
+        font-size: 18px;
+    }
+    .contact-us p,
+    .intro-text {
+        font-size: 17px;
+    }
+    .contact-us img {
+        height: 180px;
+    }
+    .contact-details {
+        padding: 16px;
+    }
+    .form-card {
+        padding: 20px;
+    }
+    .form-card h3 {
+        font-size: 18px;
+    }
+    .form-group label,
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        font-size: 16px;
+    }
+
+    .send-btn {
+        font-size: 16px;
+        padding: 12px;
+    }
+
+     .contact-us img{
+        width: 80%;
+        height: auto;
+    }
+
+     .notice h4 {
+        font-size: 16px;
+    }
+}

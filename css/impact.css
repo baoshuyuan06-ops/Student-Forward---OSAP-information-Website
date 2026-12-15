@@ -1,0 +1,1687 @@
+/* ==========================================================================
+   Student Forward OSAP 2026
+   Impacts Analysis & Data Visualization
+   ========================================================================== */
+
+/* Controls the layout or appearance of this element within the page. */
+:root {
+  --navy: #1d2a44;
+  --navy-deep: #16203a;
+  --navy-soft: #33456b;
+  --red: #b23a2a;
+  --red-dark: #922d20;
+  --cream: #f4f1e8;
+  --paper: #ffffff;
+  --ink: #1b1c1f;
+  --body: #3d3b36;
+  --muted: #77736a;
+  --line: #e5e0d3;
+  --line-strong: #d8d2c2;
+  --panel: #f3f3f0;
+  --panel-warm: #f0eee7;
+  --shadow: 0 1px 2px rgba(22, 30, 50, 0.04), 0 10px 30px rgba(22, 30, 50, 0.045);
+  --radius: 12px;
+  --font-sans: "Raleway";
+  --font-serif: "Raleway";
+}
+
+*,
+*::before,
+/* Establishes a site-wide baseline so typography, sizing, and page rendering remain consistent. */
+*::after {
+  box-sizing: border-box;
+}
+
+/* Establishes a site-wide baseline so typography, sizing, and page rendering remain consistent.
+   Controls whether in-page scrolling is immediate or smooth.
+*/
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 0;
+}
+
+/* Establishes a site-wide baseline so typography, sizing, and page rendering remain consistent.
+   Controls space outside the element to separate it from nearby content.
+   Sets the typeface, with fallback fonts if the preferred font is unavailable.
+   Sets text size to establish a clear reading hierarchy.
+*/
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--cream);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Controls the layout or appearance of this element within the page.
+   Sets the text or icon color to maintain the page's visual hierarchy and readability.
+*/
+a {
+  color: inherit;
+}
+
+img,
+/* Controls the layout or appearance of this element within the page.
+   Controls the layout model used to arrange this element and its children.
+   Limits the element's width so content remains readable on wide screens.
+*/
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Controls the layout or appearance of this element within the page.
+   Sets text size to establish a clear reading hierarchy.
+   Sets spacing between lines to make text easier to read.
+   Aligns this inline element relative to the surrounding text.
+*/
+sup.cite {
+  font-size: 16px;
+  line-height: 0;
+  vertical-align: super;
+  white-space: nowrap;
+}
+
+/* Controls the layout or appearance of this element within the page.
+   Sets the text or icon color to maintain the page's visual hierarchy and readability.
+   Controls decorative lines such as link underlines.
+   Controls text thickness to distinguish headings and important information.
+*/
+sup.cite a {
+  color: var(--red);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0 1px;
+}
+
+/* Defines an interactive link or button state and gives users visual feedback when they interact with it.
+   Controls decorative lines such as link underlines.
+*/
+sup.cite a:hover {
+  text-decoration: underline;
+}
+
+/*navigation*/
+.header {
+    position: fixed;
+    width: 100%;
+    background-color: #24344B;
+    z-index: 999;
+}
+
+.logo {
+    position: absolute;
+    top: 0;
+    left: 30px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+
+}
+
+.logo img {
+    width: 140px;
+    height: auto;
+    display: block;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 70px;
+    gap: 20px;
+    padding: 0 30px 0 120px;
+}
+
+nav a {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: white;
+    text-decoration: none;
+    padding: 6px 15px;
+    border-radius: 10px;
+    white-space: nowrap;
+    transition: background-color 0.3s ease;
+}
+
+nav a.active {
+    background-color: #A3433E;
+
+}
+
+nav a:hover {
+    background-color: #A3433E;
+}
+
+/* Hamburger Button - Hidden on Desktop */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 45px;
+    height: 45px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    margin: 6px auto;
+    background-color: white;
+    border-radius: 3px;
+    transition: 0.3s ease;
+}
+
+/* Hamburger Button - Hidden on Desktop */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 45px;
+    height: 45px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    margin: 6px auto;
+    background-color: white;
+    border-radius: 3px;
+    transition: 0.3s ease;
+}
+
+
+
+/* Responsive Design - Tablet */
+/* Screen width: 768px - 1023px */
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+
+    .header {
+        min-height: 70px;
+    }
+
+    /* Show Hamburger Button */
+
+    .menu-toggle {
+        display: block;
+        position: absolute;
+        right: 30px;
+        top: 12px;
+    }
+
+    /* Hide Navigation by Default */
+
+    .header nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+
+        width: 100%;
+        height: auto;
+
+        background-color: #24344B;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        padding: 15px 20px;
+        gap: 5px;
+
+        box-sizing: border-box;
+        z-index: 1000;
+    }
+
+    /* Show Navigation When Clicked */
+
+    .header nav.active {
+        display: flex;
+    }
+
+    /* Navigation Links */
+
+    .header nav a {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+        padding: 12px 15px;
+    }
+}
+
+
+
+/* Responsive Design - Mobile */
+/* Screen width: 767px and below */
+
+@media screen and (max-width: 767px) {
+
+    .header {
+        min-height: 65px;
+    }
+
+    /* Smaller Logo */
+
+    .logo {
+        left: 15px;
+        height: 65px;
+    }
+
+    .logo img {
+        width: 115px;
+    }
+
+    /* Show Hamburger Button */
+
+    .menu-toggle {
+        display: block;
+        position: absolute;
+        right: 15px;
+        top: 10px;
+    }
+
+    /* Hide Navigation by Default */
+
+    .header nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+
+        width: 100%;
+        height: auto;
+
+        background-color: #24344B;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        padding: 12px 15px;
+        gap: 5px;
+
+        box-sizing: border-box;
+        z-index: 1000;
+    }
+
+    /* Show Navigation When Clicked */
+
+    .header nav.active {
+        display: flex;
+    }
+
+    /* Navigation Links */
+
+    .header nav a {
+        width: 100%;
+        box-sizing: border-box;
+        font-size: 17px;
+        text-align: center;
+        padding: 12px;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   Page shell / hero
+   -------------------------------------------------------------------------- */
+
+/* Controls the introductory page area and its spacing, keeping the main message easy to scan.
+   Limits the element's width so content remains readable on wide screens.
+   Controls space outside the element to separate it from nearby content.
+   Adds space inside the element so its content does not touch its edges.
+*/
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 28px 72px;
+}
+
+/* Controls the introductory page area and its spacing, keeping the main message easy to scan.
+   Controls space outside the element to separate it from nearby content.
+   Sets text size to establish a clear reading hierarchy.
+   Sets spacing between lines to make text easier to read.
+*/
+
+.hero {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 110px 28px 0;
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: clamp(26px, 3vw, 34px);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.022em;
+  color: #24344B;
+}
+
+/* Controls the introductory page area and its spacing, keeping the main message easy to scan.
+   Controls space outside the element to separate it from nearby content.
+   Limits the element's width so content remains readable on wide screens.
+   Sets text size to establish a clear reading hierarchy.
+*/
+.hero .lead {
+  margin: 0;
+  max-width: 600px;
+  font-size: 16.5px;
+  line-height: 1.55;
+  color: #24344B;
+  font-weight: bold;
+}
+
+/* Controls the introductory page area and its spacing, keeping the main message easy to scan.
+   Controls the layout model used to arrange this element and its children.
+   Allows flex items to move onto another line when space is limited.
+   Aligns child items along the layout's cross axis.
+*/
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+/* Defines an interactive link or button state and gives users visual feedback when they interact with it.
+   Controls the layout model used to arrange this element and its children.
+   Aligns child items along the layout's cross axis.
+   Sets consistent spacing between items in the layout.
+*/
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 22px;
+  border-radius: 999px;
+  background: var(--red);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  border: 1px solid var(--red);
+  transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+/* Defines an interactive link or button state and gives users visual feedback when they interact with it.
+   Sets the element's background color or fill, helping establish visual grouping and contrast.
+   Visually moves or transforms the element without changing its normal layout position.
+   Adds depth and separation without changing the element's layout size.
+*/
+.btn:hover {
+  background: var(--red-dark);
+  border-color: var(--red-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(178, 58, 42, 0.22);
+}
+
+/* Defines an interactive link or button state and gives users visual feedback when they interact with it.
+   Visually moves or transforms the element without changing its normal layout position.
+*/
+.btn:active {
+  transform: translateY(0);
+}
+
+/* Defines an interactive link or button state and gives users visual feedback when they interact with it.
+   Sets the element's background color or fill, helping establish visual grouping and contrast.
+   Sets the text or icon color to maintain the page's visual hierarchy and readability.
+*/
+.btn.btn-ghost {
+  background: transparent;
+  color: var(--red);
+}
+
+/* Defines an interactive link or button state and gives users visual feedback when they interact with it.
+   Sets the element's background color or fill, helping establish visual grouping and contrast.
+   Adds depth and separation without changing the element's layout size.
+*/
+.btn.btn-ghost:hover {
+  background: rgba(178, 58, 42, 0.07);
+  box-shadow: none;
+}
+
+/* Defines an interactive link or button state and gives users visual feedback when they interact with it.
+   Sets the element's width within its parent layout.
+   Sets the element's height and therefore the space available for its content.
+*/
+.btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* Controls the introductory page area and its spacing, keeping the main message easy to scan.
+   Adds space above the element to separate it from the preceding content.
+   Sets text size to establish a clear reading hierarchy.
+   Sets the text or icon color to maintain the page's visual hierarchy and readability.
+*/
+.hero-meta {
+  margin-top: 14px;
+  font-size: 16px;
+  color: #24344B;
+  letter-spacing: 0.01em;
+  font-weight: bold;
+
+}
+
+/* Controls the introductory page area and its spacing, keeping the main message easy to scan.
+   Sets the element's height and therefore the space available for its content.
+   Sets the element's background color or fill, helping establish visual grouping and contrast.
+   Controls space outside the element to separate it from nearby content.
+*/
+.hero-rule {
+  height: 1px;
+  background: var(--line-strong);
+  margin: 22px 0 28px;
+  border: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Cards
+   -------------------------------------------------------------------------- */
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Sets the element's background color or fill, helping establish visual grouping and contrast.
+   Rounds the element's corners for a softer visual appearance.
+   Adds depth and separation without changing the element's layout size.
+*/
+.card {
+  background: var(--paper);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 28px 32px 24px;
+  margin-bottom: 26px;
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Controls the layout model used to arrange this element and its children.
+   Aligns child items along the layout's cross axis.
+   Distributes child items along the layout's main axis.
+*/
+.card-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Controls space outside the element to separate it from nearby content.
+   Sets text size to establish a clear reading hierarchy.
+   Sets spacing between lines to make text easier to read.
+*/
+.card-title {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.012em;
+  color: #1a2132;
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Sets text size to establish a clear reading hierarchy.
+   Controls text thickness to distinguish headings and important information.
+   Adjusts spacing between characters to refine readability and visual tone.
+*/
+.card-kicker {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color:rgb(4, 9, 40);
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Controls space outside the element to separate it from nearby content.
+   Adds internal space above the content.
+   Adds a top divider to separate this content from the section above.
+*/
+.card-source {
+  margin: 14px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 16px;
+  line-height: 1.5;
+  color: black;
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Sets the text or icon color to maintain the page's visual hierarchy and readability.
+*/
+.card-source sup.cite a {
+  color: var(--red);
+}
+
+/* Controls the layout or appearance of this element within the page.
+   Controls the layout model used to arrange this element and its children.
+   Defines the number and relative widths of the grid columns.
+   Sets consistent spacing between items in the layout.
+*/
+.split {
+  display: grid;
+  grid-template-columns: 1.65fr 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* Controls the layout or appearance of this element within the page.
+   Defines the number and relative widths of the grid columns.
+*/
+.split.reverse {
+  grid-template-columns: 1fr 1.65fr;
+}
+
+/* Styles the data-visualization area so charts, labels, and legends remain clear and well aligned.
+   Prevents the element from becoming narrower than the space its content needs.
+   Controls the layout model used to arrange this element and its children.
+   Sets the direction in which flex items are arranged.
+*/
+.chart-wrap {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+
+/* Styles the data-visualization area so charts, labels, and legends remain clear and well aligned.
+   Controls the layout model used to arrange this element and its children.
+   Aligns child items along the layout's cross axis.
+   Sets consistent spacing between items in the layout.
+*/
+.chart-cap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 6px;
+  font-size: 16px;
+  color: #192537;
+}
+
+/* Styles the data-visualization area so charts, labels, and legends remain clear and well aligned.
+   Sets the element's width within its parent layout.
+   Sets the element's height and therefore the space available for its content.
+   Rounds the element's corners for a softer visual appearance.
+*/
+.chart-cap .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--navy);
+  flex: 0 0 auto;
+}
+
+/* Styles the data-visualization area so charts, labels, and legends remain clear and well aligned.
+   Sets the element's background color or fill, helping establish visual grouping and contrast.
+*/
+.chart-cap .dot.red {
+  background: var(--red);
+}
+
+/* Styles the data-visualization area so charts, labels, and legends remain clear and well aligned.
+   Sets the element's width within its parent layout.
+   Sets the element's height and therefore the space available for its content.
+*/
+.chart {
+  width: 100%;
+  height: 550px;
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Sets the element's background color or fill, helping establish visual grouping and contrast.
+   Rounds the element's corners for a softer visual appearance.
+   Adds space inside the element so its content does not touch its edges.
+*/
+.analysis {
+  background: var(--panel);
+  border-radius: 8px;
+  padding: 24px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Controls space outside the element to separate it from nearby content.
+   Sets text size to establish a clear reading hierarchy.
+   Controls text thickness to distinguish headings and important information.
+*/
+.analysis h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.005em;
+  color: #1a2132;
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Controls space outside the element to separate it from nearby content.
+   Sets text size to establish a clear reading hierarchy.
+   Sets spacing between lines to make text easier to read.
+*/
+.analysis p {
+  margin: 0 0 10px;
+  font-size: 16px;
+  line-height: 1.68;
+  color: var(--body);
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Adds space below the element to separate it from the following content.
+*/
+.analysis p:last-child {
+  margin-bottom: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Short-term indicators
+   -------------------------------------------------------------------------- */
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Adds internal space below the content.
+   Adds space below the element to separate it from the following content.
+*/
+.card-head.underline {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+}
+
+/* Controls the layout or appearance of this element within the page.
+   Controls the layout model used to arrange this element and its children.
+   Defines the number and relative widths of the grid columns.
+   Sets consistent spacing between items in the layout.
+*/
+.mini-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Sets the element's background color or fill, helping establish visual grouping and contrast.
+   Rounds the element's corners for a softer visual appearance.
+   Adds space inside the element so its content does not touch its edges.
+*/
+.mini-card {
+  background: var(--panel-warm);
+  border-radius: 8px;
+  padding: 16px 18px 16px;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* Controls the layout or appearance of this element within the page.
+   Sets text size to establish a clear reading hierarchy.
+   Controls text thickness to distinguish headings and important information.
+   Adjusts spacing between characters to refine readability and visual tone.
+*/
+.mini-label {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: black;
+  margin-bottom: 2px;
+}
+
+/* Styles the data-visualization area so charts, labels, and legends remain clear and well aligned.
+   Sets the element's width within its parent layout.
+   Sets the element's height and therefore the space available for its content.
+*/
+.mini-chart {
+  width: 100%;
+  height: 118px;
+}
+
+/* Controls the layout or appearance of this element within the page.
+   Adds space above the element to separate it from the preceding content.
+   Adds internal space above the content.
+   Adds a top divider to separate this content from the section above.
+*/
+.mini-stat {
+  margin-top: 6px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(27, 28, 31, 0.08);
+}
+
+/* Controls the layout or appearance of this element within the page.
+   Controls the layout model used to arrange this element and its children.
+   Sets text size to establish a clear reading hierarchy.
+   Sets spacing between lines to make text easier to read.
+*/
+.mini-stat strong {
+  display: block;
+  font-size: 20px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #1a2132;
+}
+
+/* Controls the layout or appearance of this element within the page.
+   Controls the layout model used to arrange this element and its children.
+   Adds space above the element to separate it from the preceding content.
+   Sets text size to establish a clear reading hierarchy.
+*/
+.mini-stat span {
+  display: block;
+  margin-top: 3px;
+  font-size: 16px;
+  line-height: 1.45;
+  color: black;
+}
+
+/* Controls the layout or appearance of this element within the page.
+   Adds space above the element to separate it from the preceding content.
+   Sets the element's background color or fill, helping establish visual grouping and contrast.
+   Rounds the element's corners for a softer visual appearance.
+*/
+.text-strip {
+  margin-top: 18px;
+  background: var(--panel-warm);
+  border-radius: 8px;
+  padding: 15px 20px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--body);
+}
+
+/* Controls the layout or appearance of this element within the page.
+   Sets the text or icon color to maintain the page's visual hierarchy and readability.
+*/
+.text-strip strong {
+  color: #1a2132;
+}
+
+/* --------------------------------------------------------------------------
+   Long-term trend
+   -------------------------------------------------------------------------- */
+
+/* Styles the data-visualization area so charts, labels, and legends remain clear and well aligned.
+   Sets the element's width within its parent layout.
+   Sets the element's height and therefore the space available for its content.
+*/
+.chart-lg {
+  width: 100%;
+  height: 340px;
+}
+
+/* Controls the layout or appearance of this element within the page.
+   Controls space outside the element to separate it from nearby content.
+   Adds space inside the element so its content does not touch its edges.
+   Sets the element's background color or fill, helping establish visual grouping and contrast.
+*/
+.trend-note {
+  margin: 14px 0 0;
+  padding: 14px 18px;
+  background: var(--panel-warm);
+  border-radius: 8px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--body);
+}
+
+/* Controls the layout or appearance of this element within the page.
+   Sets the text or icon color to maintain the page's visual hierarchy and readability.
+*/
+.trend-note strong {
+  color: #1a2132;
+}
+
+/* --------------------------------------------------------------------------
+   Support page
+   -------------------------------------------------------------------------- */
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Adds space inside the element so its content does not touch its edges.
+*/
+.support-card {
+  padding: 34px 36px 32px;
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Controls space outside the element to separate it from nearby content.
+   Sets text size to establish a clear reading hierarchy.
+   Controls text thickness to distinguish headings and important information.
+*/
+.support-card h3 {
+  margin: 0 0 10px;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #1a2132;
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Adds space above the element to separate it from the preceding content.
+   Adds internal space above the content.
+   Adds a top divider to separate this content from the section above.
+*/
+.support-card h3:not(:first-child) {
+  margin-top: 30px;
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Controls space outside the element to separate it from nearby content.
+   Sets text size to establish a clear reading hierarchy.
+   Sets spacing between lines to make text easier to read.
+*/
+.support-card p {
+  margin: 0 0 12px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: rgb(25, 30, 47);
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Controls space outside the element to separate it from nearby content.
+   Adds space inside the element so its content does not touch its edges.
+   Controls the browser's default list marker appearance.
+*/
+.support-card ul {
+  margin: 0 0 4px;
+  padding: 0;
+  list-style: none;
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Controls how the element is positioned in the page layout.
+   Adds internal space to the left of the content.
+   Adds space below the element to separate it from the following content.
+*/
+.support-card ul li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  line-height: 1.68;
+  color: var(--body);
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Generates the decorative content used by this pseudo-element.
+   Controls how the element is positioned in the page layout.
+   Sets the element's offset from the left edge when its positioning mode allows it.
+*/
+.support-card ul li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 10px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--red);
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Sets the text or icon color to maintain the page's visual hierarchy and readability.
+*/
+.support-card ul li strong {
+  color: #1a2132;
+}
+
+/* Formats supporting information, impact details, or references so longer content stays structured and readable.
+   Controls the layout model used to arrange this element and its children.
+   Defines the number and relative widths of the grid columns.
+   Sets consistent spacing between items in the layout.
+*/
+.impact-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  margin-top: 4px;
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Sets the element's background color or fill, helping establish visual grouping and contrast.
+   Rounds the element's corners for a softer visual appearance.
+   Adds space inside the element so its content does not touch its edges.
+*/
+.impact-panel {
+  background: var(--panel-warm);
+  border-radius: 8px;
+  padding: 20px 22px 14px;
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Controls space outside the element to separate it from nearby content.
+   Sets text size to establish a clear reading hierarchy.
+   Controls text thickness to distinguish headings and important information.
+*/
+.impact-panel h3 {
+  margin: 0 0 12px;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: #1a2132;
+}
+
+/* Styles a content card or information panel, visually grouping related content for easier comparison.
+   Sets text size to establish a clear reading hierarchy.
+   Sets spacing between lines to make text easier to read.
+*/
+.impact-panel ul li {
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+/* Formats supporting information, impact details, or references so longer content stays structured and readable.
+   Controls space outside the element to separate it from nearby content.
+   Adds space inside the element so its content does not touch its edges.
+   Controls the browser's default list marker appearance.
+*/
+.refs {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: ref;
+}
+
+/* Formats supporting information, impact details, or references so longer content stays structured and readable.
+   Controls how the element is positioned in the page layout.
+   Adds space inside the element so its content does not touch its edges.
+   Adds space below the element to separate it from the following content.
+*/
+.refs li {
+  position: relative;
+  padding: 0 0 0 40px;
+  margin-bottom: 16px;
+  font-size: 16px;
+  line-height: 1.62;
+  color: var(--body);
+  scroll-margin-top: 24px;
+}
+
+/* Formats supporting information, impact details, or references so longer content stays structured and readable.
+   Advances the CSS counter for each matching reference item.
+   Generates the decorative content used by this pseudo-element.
+   Controls how the element is positioned in the page layout.
+*/
+.refs li::before {
+  counter-increment: ref;
+  content: "[" counter(ref) "]";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: 700;
+  color: var(--red);
+  font-size: 16px;
+}
+
+/* Formats supporting information, impact details, or references so longer content stays structured and readable.
+   Sets the text or icon color to maintain the page's visual hierarchy and readability.
+   Controls text thickness to distinguish headings and important information.
+*/
+.refs li .ref-title {
+  color: #1a2132;
+  font-weight: 600;
+}
+
+/* Formats supporting information, impact details, or references so longer content stays structured and readable.
+   Sets the text or icon color to maintain the page's visual hierarchy and readability.
+   Controls decorative lines such as link underlines.
+   Controls how long words or URLs wrap to avoid overflowing their container.
+*/
+.refs li a {
+  color: var(--red);
+  text-decoration: none;
+  word-break: break-word;
+}
+
+/* Formats supporting information, impact details, or references so longer content stays structured and readable.
+   Controls decorative lines such as link underlines.
+*/
+.refs li a:hover {
+  text-decoration: underline;
+}
+
+/* Formats supporting information, impact details, or references so longer content stays structured and readable.
+   Sets the element's background color or fill, helping establish visual grouping and contrast.
+   Rounds the element's corners for a softer visual appearance.
+   Adds depth and separation without changing the element's layout size.
+*/
+.refs li:target {
+  background: #fbf4ef;
+  border-radius: 6px;
+  box-shadow: 0 0 0 8px #fbf4ef;
+}
+
+/* Controls the layout or appearance of this element within the page.
+   Adds space above the element to separate it from the preceding content.
+*/
+.back-row {
+  margin-top: 26px;
+}
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+
+/* Styles the footer or back-to-top control, providing a clear ending and an easy way to navigate the page.
+   Controls how the element is positioned in the page layout.
+   Sets the element's background color or fill, helping establish visual grouping and contrast.
+   Sets the text or icon color to maintain the page's visual hierarchy and readability.
+*/
+.site-footer {
+  position: relative;
+  background: var(--navy);
+  color: #fff;
+  padding: 46px 28px 54px;
+}
+
+/* Styles the footer or back-to-top control, providing a clear ending and an easy way to navigate the page.
+   Limits the element's width so content remains readable on wide screens.
+   Controls space outside the element to separate it from nearby content.
+   Aligns text within its available area.
+*/
+.footer-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Styles the footer or back-to-top control, providing a clear ending and an easy way to navigate the page.
+   Controls the layout model used to arrange this element and its children.
+   Distributes child items along the layout's main axis.
+   Adds space below the element to separate it from the following content.
+*/
+.footer-logo {
+  display: inline-flex;
+  justify-content: center;
+  margin-bottom: 26px;
+}
+
+/* Styles the footer or back-to-top control, providing a clear ending and an easy way to navigate the page.
+   Sets the element's height and therefore the space available for its content.
+   Sets the element's width within its parent layout.
+*/
+.footer-logo .logo {
+  height: 58px;
+  width: auto;
+}
+
+/* Styles the site header or navigation so the brand and page links remain organized.
+   Controls the layout model used to arrange this element and its children.
+   Allows flex items to move onto another line when space is limited.
+   Distributes child items along the layout's main axis.
+*/
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 38px;
+  margin-bottom: 22px;
+}
+
+/* Styles the site header or navigation so the brand and page links remain organized.
+   Sets text size to establish a clear reading hierarchy.
+   Controls text thickness to distinguish headings and important information.
+   Sets the text or icon color to maintain the page's visual hierarchy and readability.
+*/
+.footer-nav a {
+  font-size: 16px;
+  font-weight: 500;
+  color: #dfe4ee;
+  text-decoration: none;
+  transition: color 0.18s ease;
+}
+
+/* Styles the site header or navigation so the brand and page links remain organized.
+   Sets the text or icon color to maintain the page's visual hierarchy and readability.
+   Controls decorative lines such as link underlines.
+   Moves an underline away from the text for clearer separation.
+*/
+.footer-nav a:hover {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Styles the footer or back-to-top control, providing a clear ending and an easy way to navigate the page.
+   Controls space outside the element to separate it from nearby content.
+   Sets text size to establish a clear reading hierarchy.
+   Sets spacing between lines to make text easier to read.
+*/
+.footer-note {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #8e9ab4;
+}
+
+/* Styles the footer or back-to-top control, providing a clear ending and an easy way to navigate the page.
+   Controls how the element is positioned in the page layout.
+   Sets the element's offset from the right edge when its positioning mode allows it.
+   Sets the element's offset from the bottom edge when its positioning mode allows it.
+*/
+.to-top {
+  position: absolute;
+  right: 34px;
+  bottom: 30px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1.5px solid #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-decoration: none;
+  transition: background-color 0.18s ease, transform 0.18s ease;
+}
+
+/* Styles the footer or back-to-top control, providing a clear ending and an easy way to navigate the page.
+   Sets the element's background color or fill, helping establish visual grouping and contrast.
+   Visually moves or transforms the element without changing its normal layout position.
+*/
+.to-top:hover {
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateY(-2px);
+}
+
+/* Styles the footer or back-to-top control, providing a clear ending and an easy way to navigate the page.
+   Sets the element's width within its parent layout.
+   Sets the element's height and therefore the space available for its content.
+*/
+.to-top svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* --------------------------------------------------------------------------
+   Reveal animation
+   -------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: no-preference) {
+/* Controls the layout or appearance of this element within the page.
+   Controls transparency, allowing the element to fade into or out of view.
+   Visually moves or transforms the element without changing its normal layout position.
+   Applies a timed animation to create a controlled entrance or movement effect.
+*/
+  .reveal {
+    opacity: 0;
+    transform: translateY(14px);
+    animation: rise 0.6s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+  }
+
+  .reveal:nth-of-type(1) { animation-delay: 0.04s; }
+  .reveal:nth-of-type(2) { animation-delay: 0.1s; }
+  .reveal:nth-of-type(3) { animation-delay: 0.16s; }
+  .reveal:nth-of-type(4) { animation-delay: 0.22s; }
+
+  @keyframes rise {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Responsive
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 900px) {
+  .header-inner {
+    height: auto;
+    min-height: 64px;
+    padding: 10px 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .main-nav {
+    gap: 2px;
+  }
+
+  .main-nav a {
+    padding: 6px 10px;
+    font-size: 16px;
+  }
+
+  .page {
+    padding: 30px 20px 56px;
+  }
+
+  .card {
+    padding: 22px 22px 20px;
+  }
+
+  .split,
+  .split.reverse {
+    grid-template-columns: 1fr;
+  }
+
+  .chart {
+    height: 280px;
+  }
+}
+
+@media (max-width: 680px) {
+  .mini-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .impact-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .support-card {
+    padding: 24px 20px 22px;
+  }
+
+  .brand .logo {
+    height: 38px;
+  }
+
+  .card-head {
+    margin-bottom: 14px;
+  }
+
+  .to-top {
+    right: 16px;
+    bottom: 16px;
+    width: 38px;
+    height: 38px;
+  }
+
+  .chart-lg {
+    height: 300px;
+  }
+}
+
+.cap-note {
+  color: black;
+  font-size: 16px;
+  margin-left: 2px;
+}
+
+.chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 18px;
+  margin: 0 0 8px;
+  font-size: 16px;
+  color: var(--body);
+}
+
+.chart-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.chart-legend .dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--navy);
+}
+
+.chart-legend .dot.red {
+  background: var(--red);
+}
+
+.chart-legend .legend-note {
+  color: rgb(25, 30, 47);
+  font-size: 16px;
+}
+
+
+/* --------------------------------------------------------------------------
+   Single-page sections: analysis cards / data viz / support
+   -------------------------------------------------------------------------- */
+
+
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+  margin-bottom: 30px;
+}
+
+.impact-card {
+  background: var(--paper);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 30px 30px 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.impact-card h2 {
+  margin: 0 0 6px;
+  text-align: center;
+  font-size: 22px;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: #1a2132;
+}
+
+.impact-sub {
+  margin: 0 0 18px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #24344B;
+}
+
+.impact-lede {
+  margin: 0 0 16px;
+  font-size: 16px;
+  line-height: 1.68;
+  color: var(--body);
+}
+
+.impact-card ul {
+  margin: 0 0 18px;
+  padding: 0;
+  list-style: none;
+}
+
+.impact-card ul li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 11px;
+  font-size: 16px;
+  line-height: 1.66;
+  color: var(--body);
+}
+
+.impact-card ul li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 9px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--red);
+}
+
+.impact-card ul li strong {
+  color: #1a2132;
+}
+
+.card-link {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--red);
+  text-decoration: none;
+  transition: gap 0.18s ease, color 0.18s ease;
+}
+
+.card-link svg {
+  width: 13px;
+  height: 13px;
+}
+
+.card-link:hover {
+  color: var(--red-dark);
+  gap: 9px;
+}
+
+.viz-section {
+  margin-top: 4px;
+}
+
+.viz-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.viz-eyebrow {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: black;
+}
+
+.viz-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(178, 58, 42, 0.35);
+  background: transparent;
+  color: var(--red);
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+.viz-back svg {
+  width: 13px;
+  height: 13px;
+}
+
+.viz-back:hover {
+  background: rgba(178, 58, 42, 0.07);
+  border-color: var(--red);
+  transform: translateY(-1px);
+}
+
+.support-section {
+  margin-top: 14px;
+  padding-top: 34px;
+  border-top: 1px solid var(--line-strong);
+}
+
+.section-heading {
+  margin: 0 0 6px;
+  font-size: clamp(24px, 2.6vw, 30px);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #141a29;
+}
+
+.section-lead {
+  margin: 0 0 20px;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--body);
+}
+
+.back-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+
+
+/*footer*/
+
+.footer {
+    position: relative;
+    background-color: #24344B;
+    padding: 15px 40px 50px;
+    text-align: center;
+    font-family: 'Raleway', sans-serif;
+}
+
+
+/*footer logo*/
+
+.footer-logo img {
+    width: 220px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+
+/*footer navigation*/
+
+.footer-nav {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 10px;
+    padding: 0;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.footer-nav a {
+    color: #F4F2ED;
+    font-size: 20px;
+    font-weight: 400;
+    text-decoration: none;
+    padding: 0;
+}
+
+.footer-nav a:hover {
+    background-color: transparent;
+    text-decoration: underline;
+}
+
+
+/*smooth scrolling*/
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* Responsive design: Desktop breakpoint: screen width 1024px or wider, use base styles above */
+
+
+
+/* Responsive design: Tablet breakpoint: screen width between 768px and 1023px */
+@media screen and (min-width: 768px) and (max-width: 1023px){
+     /* Footer links: 2 columns * 3 rows */
+    .footer-nav {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+
+}
+
+
+/* Responsive design: Mobile breakpoint: screen width 767px or smaller */
+@media screen and (max-width: 767px) {
+
+    /* Footer links: 2 columns * 3 rows, smaller font */
+    .footer-nav {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        gap: 8px;
+    }
+
+    .footer-nav a {
+        font-size: 16px;
+    }
+
+}
+
+
+
+
+
+
+
+/* Back-to-top floating button: fixed keeps it stuck at the bottom-right of the viewport
+display: none hides it by default; flex centers the up arrow icon inside the circle */
+.back-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #24344B;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    z-index: 999;
+    border: 2px solid #FFFFFF;
+
+}
+
+/* Hover state: change button background colour when the mouse hovers over it */
+.back-top:hover{
+    background-color: #A3433E;
+}
+
+/* Set size for the Font Awesome upward arrow icon */
+.fa-arrow-up{
+    font-size: 25px;
+    color: #FFFFFF;
+}
+
+@media (max-width: 760px) {
+  .impact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+
+
+
+/* Tablet */
+@media (max-width: 900px) {
+    .hero {
+        padding: 100px 20px 0;
+    }
+}
+
+/* Mobile */
+@media (max-width: 680px) {
+    .hero {
+        padding: 85px 18px 0;
+    }
+
+    .hero h1 {
+        font-size: 20px;
+    }
+}

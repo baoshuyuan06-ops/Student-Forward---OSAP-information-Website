@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Forward Homepage</title>
+
+    <!--css-->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!--font family: Raleway and Bodoni Moda-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap" rel="stylesheet">
+
+    <!--icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+</head>
+<body>
+    <!--navigation-->
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="images/Student_Forward_Logo.png" alt="A logo of Student Forward">
+        </a>
+
+        <!-- Hamburger Menu Button-->
+         <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+         </button>
+
+        <nav id="nav-menu" aria-label="Main Navigation">
+           <a href="index.html" class="active" aria-current="page">Home</a>
+           <a href="osap-history.html">OSAP History</a>
+           <a href="impact.html">Impact</a>
+           <a href="resources.html">Resources</a>
+           <a href="calculator.html">Calculator</a>
+           <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!--hero section-->
+        <section class="hero" aria-label="Student Forward introduction">
+                
+            <!--background image-->
+            <img class="hero-image" id="hero-image" 
+            src="images/homepage_1.jpg" alt="Bookshelves in a library">
+
+                <!--circle message-->
+                <div class="circle-message">
+                    <div class="circle-text">
+                        <span>YOUR</span>
+                        <strong>FUTURE</strong>
+                        <span>MATTERS.</span>
+                    </div>
+                </div>
+
+                <!--introduction-->
+                <section class="intro">
+                    <h1>FINANCIAL BARRIERS SHOULD NOT DEFINE A STUDENT'S FUTURE.</h1>
+                    <p>Student Forward helps Ontario students understand 
+                       OSAP changes, explore financial support, and make
+                       informed decisions about their education.
+                    </p>
+
+                    <a href="resources.html" class="resources-button">
+                        EXPLORE RESOURCES
+                    </a>
+                </section>
+        </section>
+
+        <!--OSAP documentary-->
+        <section class="documentary">
+            <p class="documentary-label">STUDENT FORWARD PRESENTS</p>
+            <h2>A Student's Future: Life After OSAP Cuts</h2>
+            <p class="documentary-description">
+                Exploring the real experiences, challenges,
+                and uncertainties faced by Ontario students.
+            </p>
+
+            <video class="documentary-video" controls playsinline preload="metadata" poster="images/video_cover.png">
+                <source src="videos/homepage_video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <p class="documentary-credit">
+                An original documentary by the Student Forward team.
+            </p>
+        </section>
+
+        <!--know your options-->
+        <section class="options">
+
+            <h2>KNOW YOUR OPTIONS</h2>
+
+            <div class="options-grid">
+
+                <!--option 01-->
+                <div class="option-card">
+                    <span class="option-number">01/</span>
+
+                    <h3>OSAP Policy & History</h3>
+
+                    <p>Understand the changes</p>
+
+                    <a href="osap-history.html" class="learn-more">
+                            Learn more →
+                    </a>
+                </div>
+
+                <!--option 02-->
+                <div class="option-card">
+                    <span class="option-number">02/</span>
+
+                    <h3>Impact Analysis & Data Visualization</h3>
+
+                    <p>Explore student challenges</p>
+
+                    <a href="impact.html" class="learn-more">
+                        Learn more →
+                    </a>
+                </div>
+
+                <!--option 03-->
+                <div class="option-card">
+                    <span class="option-number">03/</span>
+
+                    <h3>Financial Calculator</h3>
+
+                    <p>Plan your student budget</p>
+
+                    <a href="calculator.html" class="learn-more">
+                        Learn more →
+                    </a>
+                </div>
+
+                <!--option 04-->
+                <div class="option-card">
+                    <span class="option-number">04/</span>
+
+                    <h3>Financial Resources & Student Experiences</h3>
+
+                    <p>Find available support</p>
+
+                    <a href="resources.html" class="learn-more">
+                        Learn more →
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <!--footer-->
+    <!--back to top button-->
+        <button class="back-top" aria-label="Back to top">
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+
+
+    <footer class="footer">
+        <!--footer logo-->
+        <div class="footer-logo">
+            <a href="index.html">
+                <img src="images/Student_Forward_Logo.png" alt="A logo of Student Forward">
+            </a>
+        </div>
+
+        <!--footer navigation-->
+        <nav class="footer-nav" aria-label="Footer Navigation">
+            <a href="index.html">Home</a>
+            <a href="osap-history.html">OSAP History</a>
+            <a href="impact.html">Impact</a>
+            <a href="resources.html">Resources</a>
+            <a href="calculator.html">Calculator</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </footer>
+    <script src="javascript/script.js"></script>
+</body>
+</html>

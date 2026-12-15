@@ -1,0 +1,747 @@
+/* Reset default browser margin and padding for all elements, pseudo-elements included
+box-sizing: border-box makes padding and borders count inside the defined width */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+
+/*navigation*/
+.header {
+   position: fixed;
+   width: 100%;
+   background-color: #24344B;
+   z-index: 999;
+}
+
+
+.logo {
+   position: absolute;
+   top: 0;
+   left: 30px;
+   height: 70px;
+   display: flex;
+   align-items: center;
+
+
+}
+
+
+.logo img {
+   width: 140px;
+   height: auto;
+   display: block;
+}
+
+
+nav {
+   display: flex;
+   justify-content: flex-end;
+   align-items: center;
+   height: 70px;
+   gap: 20px;
+   padding: 0 30px 0 120px;
+}
+
+
+nav a {
+   font-family: 'Bodoni Moda', serif;
+   font-size: 20px;
+   font-weight: 500;
+   color: white;
+   text-decoration: none;
+   padding: 6px 15px;
+   border-radius: 10px;
+   white-space: nowrap;
+   transition: background-color 0.3s ease;
+}
+
+
+nav a.active {
+   background-color: #A3433E;
+
+
+}
+
+
+nav a:hover {
+   background-color: #A3433E;
+}
+
+
+/* Hamburger Button - Hidden on Desktop */
+
+
+.menu-toggle {
+   display: none;
+background: none;
+   border: none;
+   cursor: pointer;
+   width: 45px;
+   height: 45px;
+}
+
+
+.menu-toggle span {
+   display: block;
+   width: 28px;
+   height: 3px;
+   margin: 6px auto;
+   background-color: white;
+   border-radius: 3px;
+   transition: 0.3s ease;
+}
+
+
+/* Hamburger Button - Hidden on Desktop */
+
+
+.menu-toggle {
+   display: none;
+   background: none;
+   border: none;
+   cursor: pointer;
+   width: 45px;
+   height: 45px;
+}
+
+
+.menu-toggle span {
+   display: block;
+   width: 28px;
+   height: 3px;
+   margin: 6px auto;
+   background-color: white;
+   border-radius: 3px;
+   transition: 0.3s ease;
+}
+
+
+/* Responsive Design - Tablet */
+/* Screen width: 768px - 1023px */
+
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+
+
+   .header {
+       min-height: 70px;
+   }
+
+
+   /* Show Hamburger Button */
+
+
+   .menu-toggle {
+       display: block;
+       position: absolute;
+       right: 30px;
+       top: 12px;
+   }
+
+
+   /* Hide Navigation by Default */
+
+
+   .header nav {
+       display: none;
+       position: absolute;
+       top: 70px;
+       left: 0;
+
+
+       width: 100%;
+       height: auto;
+
+
+       background-color: #24344B;
+
+
+       flex-direction: column;
+       align-items: stretch;
+
+
+       padding: 15px 20px;
+       gap: 5px;
+
+
+       box-sizing: border-box;
+       z-index: 1000;
+   }
+
+
+   /* Show Navigation When Clicked */
+
+
+   .header nav.active {
+       display: flex;
+   }
+
+
+   /* Navigation Links */
+
+
+   .header nav a {
+       width: 100%;
+       box-sizing: border-box;
+       text-align: center;
+       padding: 12px 15px;
+   }
+}
+
+
+
+
+
+
+/* Responsive Design - Mobile */
+/* Screen width: 767px and below */
+
+
+@media screen and (max-width: 767px) {
+
+
+   .header {
+       min-height: 65px;
+   }
+
+
+   /* Smaller Logo */
+
+
+   .logo {
+       left: 15px;
+       height: 65px;
+   }
+
+
+   .logo img {
+       width: 115px;
+   }
+
+
+   /* Show Hamburger Button */
+
+
+   .menu-toggle {
+       display: block;
+       position: absolute;
+       right: 15px;
+       top: 10px;
+   }
+
+
+   /* Hide Navigation by Default */
+
+
+   .header nav {
+       display: none;
+       position: absolute;
+       top: 65px;
+       left: 0;
+
+
+       width: 100%;
+       height: auto;
+
+
+       background-color: #24344B;
+
+
+       flex-direction: column;
+       align-items: stretch;
+
+
+       padding: 12px 15px;
+       gap: 5px;
+
+
+       box-sizing: border-box;
+       z-index: 1000;
+   }
+
+
+   /* Show Navigation When Clicked */
+
+
+   .header nav.active {
+       display: flex;
+   }
+
+
+   /* Navigation Links */
+
+
+   .header nav a {
+       width: 100%;
+       box-sizing: border-box;
+       font-size: 17px;
+       text-align: center;
+       padding: 12px;
+   }
+}
+
+
+
+
+
+
+
+
+
+/* Set global page font, background and text colour
+   overflow-x: hidden stops unwanted horizontal side scrolling
+   padding-bottom adds empty space at the very bottom of the page */
+body{
+    font-family: Raleway;
+    background-color: #F4F2ED;
+    color: black;
+    overflow-x: hidden;
+}
+
+
+/*add some gaps between the navbar and page-intro section, avoiding overlapping*/
+main{
+    padding-top: 65px;
+}
+
+
+/*page-intro*/
+
+/*Center the opening text block and add vertical spacing*/
+.page-intro{
+    text-align: center;
+    padding: 50px 20px;
+    color: black;
+}
+
+/* Large bold heading for the page title */
+.page-intro h1{
+    font-size: 36px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+/* Body paragraph style: max-width limits line length for easier reading, margin:0 auto centers it */
+.page-intro p{
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.5;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Horizontal divider line: width:80% keeps it shorter than full page, border-radius softens the edges */
+.page-intro hr{
+    margin: 50px auto;
+    width: 80%;
+    border: 5px solid #24344B;
+    border-radius: 5px;
+}
+
+/* Timeline base: remove default bullet points, position:relative acts as anchor  or child positioned elements
+fixed narrow width creates the central timeline line */
+.timeline ul li{
+    list-style: none;
+    position: relative;
+    width: 10px;
+    margin: 0 auto;
+    padding-top: 50px;
+    background: #FFFFFF;
+}
+
+
+/* ::after creates the rotated diamond shape for the timeline marker
+left:50% + translateX(-50%) perfectly centers the shape */
+.timeline ul li::after{
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%) rotate(45deg);
+    width: 20px;
+    height: 20px;
+    z-index: 2;
+    background: #24344B;
+}
+
+
+/* Timeline content box: position:relative lets nested absolute elements (the time tag) position correctly
+display:flex vertically centers inner content inside this box */
+.timeline ul li div{
+    position: relative;
+    bottom: 0;
+    width: 400px;
+    padding: 20px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    line-height: 1.5;
+}
+
+
+/* Time label on top of each timeline card
+   display:flex centers the year text inside this coloured tag */
+.timeline ul li div time{
+    position: absolute;
+    background: #A3433E;
+    width: 100px;
+    height: 40px;
+    top: -21px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    letter-spacing: 2px;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+/* Inner wrapper inside the card: flex-direction:column stacks content vertically, gap adds consistent space between items */
+.timeline ul li div div {
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Shared style for all timeline year cards
+   box-shadow adds soft depth under each white card */
+   .year-1966, .year-2005, .year-2012, .year-2016, .year-2019, .year-2026{
+    box-shadow: 10px 8px 6px rgb(111, 111, 111);
+    background: #FFFFFF;
+}
+
+
+/*Animation for timeline year cards*/
+
+/* Initial hidden state for timeline cards before animation
+   transition smoothly animates changes to opacity, transform and visibility over 0.5 seconds */
+.timeline ul li div{
+    visibility: hidden;
+    opacity: 0;
+    transition: all 0.5s ease-in-out;
+}
+
+
+ /* offset odd-index cards to the right with a small rotation for the starting animation state */
+.timeline ul li:nth-of-type(odd)> div {
+  transform: translate3d(100px, -10px, 0) rotate(10deg);
+}
+
+
+/* offset even-index cards to the left with a small rotation for the starting animation state */
+.timeline ul li:nth-of-type(even) > div {
+  transform: translate3d(-100px, -10px, 0) rotate(10deg);
+}
+
+/* Active animation state: remove transform offset, make the card fully visible when .in-view class is added by JS */
+.timeline ul li.in-view div {
+  transform: none;
+  visibility: visible;
+  opacity: 1;
+}
+
+
+
+
+/* Policy section layout: flex-direction: column stacks headings and paragraphs vertically, gap creates uniform spacing */
+.policy-changes{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 60px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    margin-left: 40px;
+}
+
+/* Bold heading style for section titles */
+.policy-changes h2{
+    font-size: 28px;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+/* Section paragraph: max-width keeps readable line length */
+.policy-changes p{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.5;
+    max-width: 800px;
+}
+
+/* Indent list items and add vertical space between each bullet point */
+.policy-changes ul li{
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+/* News section layout, matching the structure of the policy section */
+.recent-news{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 60px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    margin-left: 40px;
+}
+
+/* Bold main heading for the news block */
+.recent-news h2{
+    font-size: 28px;
+    font-weight: 900;
+    font-family: Raleway;
+    margin-bottom: 10px;
+}
+
+/* Secondary headline using a decorative serif font */
+.recent-news h3{
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+/* Standard paragraph styling for news text */
+.recent-news p{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.5;
+    max-width: 800px;
+}
+
+/* Indent and space the news bullet points */
+.recent-news ul li{
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+
+/*footer*/
+
+
+.footer {
+   position: relative;
+   background-color: #24344B;
+   padding: 15px 40px 50px;
+   text-align: center;
+   font-family: 'Raleway', sans-serif;
+}
+
+
+
+
+/*footer logo*/
+
+
+.footer-logo img {
+   width: 220px;
+   height: auto;
+   display: block;
+   margin: 0 auto;
+}
+
+
+
+
+/*footer navigation*/
+
+
+.footer-nav {
+   display: grid;
+   grid-template-columns: repeat(3,1fr);
+   grid-template-rows: repeat(2, 1fr);
+   gap: 10px;
+   padding: 0;
+   margin-top: 10px;
+   text-align: center;
+}
+
+
+.footer-nav a {
+   color: #F4F2ED;
+   font-size: 20px;
+   font-weight: 400;
+   text-decoration: none;
+   padding: 0;
+}
+
+
+.footer-nav a:hover {
+   background-color: transparent;
+   text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+/* Responsive design: Desktop breakpoint: screen width 1024px or wider, use base styles above */
+
+
+
+
+
+
+/* Responsive design: Tablet breakpoint: screen width between 768px and 1023px */
+@media screen and (min-width: 768px) and (max-width: 1023px){
+
+
+
+
+    /* Footer links: 2 columns * 3 rows */
+   .footer-nav {
+       grid-template-columns: repeat(2, 1fr);
+       grid-template-rows: repeat(3, 1fr);
+       gap: 10px;
+   }
+
+
+
+
+}
+
+
+
+
+/* Responsive design: Mobile breakpoint: screen width 767px or smaller */
+@media screen and (max-width: 767px) {
+
+
+   /* Footer links: 2 columns * 3 rows, smaller font */
+   .footer-nav {
+       grid-template-columns: repeat(2, 1fr);
+       grid-template-rows: repeat(3, 1fr);
+       gap: 8px;
+   }
+
+
+   .footer-nav a {
+       font-size: 16px;
+   }
+
+}
+
+
+/* Back-to-top floating button: fixed keeps it stuck at the bottom-right of the viewport
+display: none hides it by default; flex centers the up arrow icon inside the circle */
+.back-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #24344B;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    z-index: 999;
+    border: 2px solid #FFFFFF;
+
+
+}
+
+/* Hover state: change button background colour when the mouse hovers over it */
+.back-top:hover{
+    background-color: #A3433E;
+}
+
+/* Set size for the Font Awesome upward arrow icon */
+.fa-arrow-up{
+    font-size: 25px;
+    color: #FFFFFF;
+
+}
+
+/* Accessibility rule: disable all animations and transitions for users who have requested reduced motion in their system settings */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none;
+    transition: none;
+  }
+}
+
+
+/* Mobile breakpoint: screen width 767px or smaller
+   Shift timeline items to the left side, adjust card width and text width */
+@media screen and (max-width: 767px){
+   .timeline ul li{
+    margin-left: 20px;
+   }
+
+   .timeline ul li div{
+    width: 500px;
+   }
+
+  .timeline ul li:nth-of-type(even) > div {
+    left: 0px;
+  }
+
+  p, ul li{
+    width: 90%;
+  }
+
+}
+
+
+/* Tablet breakpoint: screen width between 768px and 1023px
+Narrow timeline cards, stack inner content vertically and adjust horizontal left positioning */
+@media screen and (min-width: 768px) and (max-width: 1023px){
+  .timeline ul li div {
+    width: 250px;
+    flex-direction: column;
+    padding: 40px;
+  }
+
+  .timeline ul li div div{
+    width: 300px;
+    margin:10px;
+   }
+   
+   .timeline ul li:nth-of-type(odd) > div {
+        left: 35px;
+    }
+
+    .timeline ul li:nth-of-type(even) > div {
+            left: -275px;
+        }
+
+        p, ul li{
+            width: 90%;
+        }
+
+    }
+
+
+/* Desktop breakpoint: screen width 1024px or wider
+Set the widest card size and the left/negative-left offsets for alternating side-by-side timeline layout */
+  @media screen and (min-width: 1024px) {
+    .timeline ul li div {
+      width: 400px;
+    }
+    
+    .timeline ul li:nth-of-type(odd) > div {
+        left: 45px;
+    }
+    
+    .timeline ul li:nth-of-type(even) > div {
+        left: -435px;
+    }
+
+}
+
+

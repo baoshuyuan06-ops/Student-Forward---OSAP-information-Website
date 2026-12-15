@@ -1,0 +1,1164 @@
+/*  STUDENT FORWARD RESOURCES PAGE Main Stylesheet */
+/* 1. GLOBAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*Define and establish reusable brand colors, typography, layout parameters, spacing, and visual effects.*/
+:root {
+    /* Brand Colors */
+    --navy: #24344B;
+    --red: #A3433E;
+    --background: #F4F2ED;
+    --white: #FFFFFF;
+    --black: #000000;
+    --grey: #A8ADB3;
+    --text: #333333;
+
+    /* Typography */
+    --font-main: "Raleway", sans-serif;
+
+    /* Layout */
+    --page-width: 1400px;
+    --page-padding: 40px;
+
+    /* Spacing */
+    --section-spacing: 85px;
+    --card-gap: 30px;
+    --card-padding: 30px;
+
+    /* Effects */
+    --radius: 12px;
+    --shadow: 0 4px 15px rgba(36, 52, 75, 0.08);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--background);
+    color: var(--black);
+    line-height: 1.6;
+}
+/*Ensure that images are responsive to prevent incomplete display caused by images exceeding the container.*/
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* Hamburger Button - Hidden on Desktop */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 45px;
+    height: 45px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    margin: 6px auto;
+    background-color: white;
+    border-radius: 3px;
+    transition: 0.3s ease;
+}
+
+
+
+/*navigation*/
+.header {
+    position: relative;
+    width: 100%;
+    background-color: #24344B;
+}
+
+.logo {
+    position: absolute;
+    top: 0;
+    left: 30px;
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+
+}
+
+.logo img {
+    width: 140px;
+    height: auto;
+    display: block;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 70px;
+    gap: 20px;
+    padding: 0 30px 0 120px;
+}
+
+nav a {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: white;
+    text-decoration: none;
+    padding: 6px 15px;
+    border-radius: 10px;
+    white-space: nowrap;
+    transition: background-color 0.3s ease;
+}
+
+nav a.active {
+    background-color: #A3433E;
+
+}
+
+nav a:hover {
+    background-color: #A3433E;
+}
+
+/*  3. RESOURCES INTRODUCTION */
+
+.resources-intro {
+    width: 100%;
+    padding: 50px 8.3% 100px;
+    background-color: var(--background);
+}
+
+/* Introduction Content */
+.intro-content {
+    width: 100%;
+    max-width: var(--page-width);
+    margin: 0 auto;
+    text-align: left;
+}
+
+/* Main Heading */
+.resources-intro h1 {
+    max-width: 1250px;
+    margin-bottom: 25px;
+
+    color: var(--black);
+    font-size: 74px;
+    font-weight: 800;
+    line-height: 1.18;
+}
+
+/* Introduction Paragraph */
+.resources-intro p {
+    max-width: 1150px;
+    margin-bottom: 45px;
+
+    color: var(--black);
+    font-size: 34px;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+/* Introduction Buttons */
+.intro-buttons {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 55px;
+}
+
+/* Shared Button Style */
+.primary-button,
+.secondary-button {
+    min-height: 92px;
+    padding: 15px 24px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 17px;
+
+    font-size: 35px;
+    font-weight: 500;
+    text-align: center;
+
+    transition: all 0.3s ease;
+}
+
+/* Primary Button */
+.primary-button {
+    background-color: var(--red);
+    color: var(--white);
+    border: 3px solid var(--red);
+}
+
+.primary-button:hover {
+    background-color: #873832;
+    border-color: #873832;
+}
+
+/* Secondary Button */
+.secondary-button {
+    background-color: var(--white);
+    color: var(--navy);
+    border: 3px solid var(--navy);
+}
+
+.secondary-button:hover {
+    background-color: var(--navy);
+    color: var(--white);
+}
+
+
+/*  4. SECTION HEADINGS */
+
+.section-heading {
+    width: 100%;
+    max-width: var(--page-width);
+    margin:  0 auto 75px;
+    text-align: left;
+}
+
+.section-heading h2 {
+    margin-bottom: 18px;
+
+    color: var(--navy);
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.25;
+    
+}
+
+.section-heading p {
+    color: var(--text);
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 1.7;
+     color: var(--navy);
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--navy);
+
+    margin-bottom: 20px;
+}
+
+
+/* 5. FINANCIAL RESOURCES SECTION */
+
+.financial-section {
+    width: 100%;
+    padding: var(--section-spacing) var(--page-padding);
+    background-color: var(--background);
+}
+
+/* Resource Cards Layout */
+.resource-container {
+    width: 100%;
+    max-width: var(--page-width);
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--card-gap);
+}
+
+/* Individual Resource Card:This CSS sets the basic size, padding, background, border radius, and shadow of a single resource card, and uses transition effects to make changes smoother when the card enters interactive states such as hover, thereby maintaining overall visual consistency on the page. */
+.resource-card {
+    min-width: 0;
+    min-height: 190px;
+
+    padding: var(--card-padding);
+
+    background-color: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.resource-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(36, 52, 75, 0.13);
+}
+
+/* Resource Card Preview */
+.card-preview {
+    display: grid;
+    grid-template-columns: 85px minmax(0, 1fr) 40px;
+    grid-template-rows: auto auto;
+    align-items: center;
+    column-gap: 20px;
+}
+
+/* Resource Title */
+.card-preview h3 {
+    margin-bottom: 12px;
+
+    color: var(--navy);
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1.5;
+
+    text-align: left;
+}
+
+/* Resource Description */
+.card-preview p {
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.8;
+
+    text-align: left;
+}
+
+/* Resource Card Preview */
+.card-preview {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+/* Expand Button */
+/*This CSS styles the card action buttons as fixed-size circular icons, centers the icons using Flexbox, and highlights the buttons in brand red. The transition ensures smoother hover-state changes for the buttons.*/
+.expand-button {
+    width: 40px;
+    height: 40px;
+
+    flex-shrink: 0;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: var(--background);
+    color: var(--red);
+
+    font-size: 25px;
+    font-weight: 700;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-decoration: none;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.expand-button:hover {
+    background-color: var(--red);
+    color: var(--white);
+}
+
+
+/* 6. STUDENT EXPERIENCES SECTION */
+
+.experiences-section {
+    width: 100%;
+    padding: var(--section-spacing) var(--page-padding);
+
+    background-color: var(--white);
+}
+
+/* Student Cards Container */
+.student-container {
+    width: 100%;
+    max-width: var(--page-width);
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--card-gap);
+}
+
+/* Individual Student Card */
+.student-card {
+    min-width: 0;
+    padding: var(--card-padding);
+
+    background-color: var(--background);
+    border-radius: var(--radius);
+
+    box-shadow: var(--shadow);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+/*When a user hovers the mouse over a student card, the card lifts slightly and a soft shadow appears, enhancing the page’s interactivity while helping users identify the card they are currently hovering over.*/
+.student-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(36, 52, 75, 0.12);
+}
+
+/* Student Information */
+.student-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+/* Student Avatar */
+.student-avatar img {
+    width: 75px;
+    height: 75px;
+
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Student Name */
+.student-details h3 {
+    color: var(--navy);
+    font-size: 19px;
+    font-weight: 800;
+}
+
+/* Student Year */
+.student-details p {
+    color: var(--red);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Student Story */
+.student-story p {
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Read Story Button */
+.student-expand {
+    margin-top: 22px;
+    padding: 10px 0;
+
+    border: none;
+    background: none;
+
+    color: var(--red);
+    font-size: 16px;
+    font-weight: 800;
+
+    transition: color 0.3s ease;
+}
+
+.student-expand:hover {
+    color: var(--navy);
+}
+
+
+/* 7. COMMUNITY INVITATION */
+
+.community-invitation {
+    max-width: 1000px;
+    margin: 75px auto 0;
+    padding: 45px;
+
+    background-color: var(--navy);
+    border-radius: var(--radius);
+
+    text-align: center;
+    color: var(--white);
+}
+
+.community-invitation h3 {
+    margin-bottom: 18px;
+
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.community-invitation p {
+    max-width: 800px;
+    margin: 0 auto 30px;
+
+    color: var(--background);
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.community-invitation .primary-button {
+    min-height: 60px;
+    font-size: 18px;
+}
+
+
+/* 8. STUDENT EXPERIENCE FORM */
+
+.experience-form {
+    width: 100%;
+    max-width: 850px;
+    margin: 75px auto 0;
+    padding: 45px;
+
+    background-color: var(--background);
+    border-radius: var(--radius);
+}
+
+/* Form Avatar */
+.form-avatar {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.form-avatar img {
+    width: 250px;
+    height: 250px;
+
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Form Heading */
+.experience-form h2 {
+    margin-bottom: 35px;
+
+    color: var(--navy);
+    font-size: 30px;
+    font-weight: 800;
+    text-align: center;
+}
+
+/* Form Layout */
+#student-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Form Group */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+/* Form Labels */
+.form-group > label {
+    color: var(--navy);
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* Form Inputs */
+.form-group input[type="text"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+
+    border: 1px solid #D0D0D0;
+    border-radius: 7px;
+
+    background-color: var(--white);
+    color: var(--text);
+
+    font-size: 15px;
+}
+
+/* Textarea :The minimum height of a multi-line text input field, allowing users to resize the input field vertically according to the entered content while keeping the width unchanged, making it more convenient for users to enter longer content.*/
+.form-group textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+/* Input Focus */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: 2px solid var(--red);
+    border-color: var(--red);
+}
+
+/* Radio Options :Arrange the radio button options horizontally while keeping their labels aligned.*/
+.radio-options {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.radio-options label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: var(--navy);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Form Buttons */
+.form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 18px;
+    margin-top: 10px;
+}
+
+/* Shared Form Button */
+.cancel-button,
+.submit-button {
+    min-width: 130px;
+    padding: 13px 25px;
+
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+/* Cancel */
+.cancel-button {
+    border: 2px solid var(--navy);
+    background-color: transparent;
+    color: var(--navy);
+}
+
+.cancel-button:hover {
+    background-color: var(--navy);
+    color: var(--white);
+}
+
+/* Submit */
+.submit-button {
+    border: 2px solid var(--red);
+    background-color: var(--red);
+    color: var(--white);
+}
+
+.submit-button:hover {
+    background-color: #873832;
+    border-color: #873832;
+}
+
+
+/*footer*/
+
+
+.footer {
+   position: relative;
+   background-color: #24344B;
+   padding: 15px 40px 50px;
+   text-align: center;
+   font-family: 'Raleway', sans-serif;
+}
+
+
+
+
+/*footer logo*/
+
+
+.footer-logo img {
+   width: 220px;
+   height: auto;
+   display: block;
+   margin: 0 auto;
+}
+
+
+
+
+/*footer navigation*/
+
+
+.footer-nav {
+   display: grid;
+   grid-template-columns: repeat(3,1fr);
+   grid-template-rows: repeat(2, 1fr);
+   gap: 10px;
+   padding: 0;
+   margin-top: 10px;
+   text-align: center;
+}
+
+
+.footer-nav a {
+   color: #F4F2ED;
+   font-size: 20px;
+   font-weight: 400;
+   text-decoration: none;
+   padding: 0;
+}
+
+
+.footer-nav a:hover {
+   background-color: transparent;
+   text-decoration: underline;
+}
+
+
+/* Back-to-top floating button: fixed keeps it stuck at the bottom-right of the viewport
+display: none hides it by default; flex centers the up arrow icon inside the circle */
+.back-top {
+   position: fixed;
+   bottom: 20px;
+   right: 20px;
+   background-color: #24344B;
+   color: #FFFFFF;
+   border: none;
+   border-radius: 50%;
+   width: 50px;
+   height: 50px;
+   display: none;
+   justify-content: center;
+   align-items: center;
+   cursor: pointer;
+   transition: background-color 0.3s ease;
+   z-index: 999;
+   border: 2px solid #FFFFFF;
+
+
+}
+
+
+/* Hover state: change button background colour when the mouse hovers over it */
+.back-top:hover{
+   background-color: #A3433E;
+}
+
+
+/* Set size for the Font Awesome upward arrow icon */
+.fa-arrow-up{
+   font-size: 25px;
+   color: #FFFFFF;
+}
+
+#back-to-top:hover {
+    background-color: var(--red);
+    transform: translateY(-4px);
+}
+/* Hide elements when the hidden attribute is applied */
+[hidden] {
+    display: none !important;
+}
+
+/* 11. TABLET RESPONSIVE DESIGN */
+
+@media screen and (max-width: 1200px) {
+
+    :root {
+        --page-padding: 30px;
+        --section-spacing: 65px;
+        --card-gap: 22px;
+        --card-padding: 25px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .nav-menu a {
+        font-size: 19px;
+    }
+
+    .resources-intro {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .resources-intro h1 {
+        font-size: 54px;
+    }
+
+    .resources-intro p {
+        font-size: 25px;
+    }
+
+    .intro-buttons {
+        gap: 20px;
+    }
+
+    .primary-button,
+    .secondary-button {
+        min-height: 70px;
+        font-size: 24px;
+    }
+
+    .student-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* 12. MOBILE RESPONSIVE DESIGN */
+
+@media screen and (max-width: 600px) {
+
+    :root {
+        --page-padding: 20px;
+        --section-spacing: 45px;
+        --card-gap: 18px;
+        --card-padding: 20px;
+    }
+
+    /* Navbar */
+    .navbar {
+        padding: 20px;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .navbar .logo img {
+        width: 150px;
+    }
+
+    .nav-menu {
+        justify-content: center;
+        gap: 7px;
+    }
+
+    .nav-menu a {
+        padding: 7px 9px;
+        font-size: 16px;
+    }
+
+    /* Introduction */
+    .resources-intro {
+        padding: 45px 20px 60px;
+    }
+
+    .resources-intro h1 {
+        font-size: 36px;
+        line-height: 1.2;
+    }
+
+    .resources-intro p {
+        font-size: 17px;
+        line-height: 1.55;
+    }
+
+    .intro-buttons {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .primary-button,
+    .secondary-button {
+        width: 100%;
+        min-height: 60px;
+        padding: 12px 18px;
+        font-size: 18px;
+    }
+
+    /* Section Headings */
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .section-heading p {
+        font-size: 16px;
+    }
+
+    /* Resource Cards */
+    .resource-container {
+        grid-template-columns: 1fr;
+    }
+
+    .card-preview {
+        grid-template-columns: 55px minmax(0, 1fr) 35px;
+        column-gap: 12px;
+    }
+
+    .resource-logo {
+        width: 50px;
+        height: 50px;
+    }
+
+    .card-preview h3 {
+        font-size: 16px;
+    }
+
+    .card-preview p {
+        font-size: 16px;
+    }
+
+    .expand-button {
+        width: 35px;
+        height: 35px;
+        font-size: 20px;
+    }
+
+    .details-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .card-details h3 {
+        font-size: 22px;
+    }
+
+    /* Student Experiences */
+    .student-container {
+        grid-template-columns: 1fr;
+    }
+
+    .community-invitation {
+        padding: 30px 20px;
+    }
+
+    .community-invitation h3 {
+        font-size: 23px;
+    }
+
+    .community-invitation p {
+        font-size: 16px;
+    }
+
+    /* Form */
+    .experience-form {
+        padding: 25px 18px;
+    }
+
+    .experience-form h2 {
+        font-size: 24px;
+    }
+
+    .radio-options {
+        gap: 20px;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+    }
+
+    .cancel-button,
+    .submit-button {
+        width: 100%;
+    }
+
+    /* Footer */
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 20px 20px;
+    }
+
+    .footer-logo {
+        width: 150px;
+    }
+
+    .footer-nav {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .footer-nav a {
+        font-size: 16px;
+    }
+}
+
+/* Responsive design: Desktop breakpoint: screen width 1024px or wider, use base styles above */
+
+
+
+
+
+
+/* Responsive design: Tablet breakpoint: screen width between 768px and 1023px */
+@media screen and (min-width: 768px) and (max-width: 1023px){
+
+
+
+
+    /* Footer links: 2 columns * 3 rows */
+   .footer-nav {
+       grid-template-columns: repeat(2, 1fr);
+       grid-template-rows: repeat(3, 1fr);
+       gap: 10px;
+   }
+
+
+
+
+}
+
+
+
+
+/* Responsive design: Mobile breakpoint: screen width 767px or smaller */
+@media screen and (max-width: 767px) {
+
+
+   /* Footer links: 2 columns * 3 rows, smaller font */
+   .footer-nav {
+       grid-template-columns: repeat(2, 1fr);
+       grid-template-rows: repeat(3, 1fr);
+       gap: 8px;
+   }
+
+
+   .footer-nav a {
+       font-size: 16px;
+   }
+
+
+}
+
+/* Responsive Design - Tablet */
+/* Screen width: 768px - 1023px */
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+
+    .header {
+        min-height: 70px;
+    }
+
+    /* Show Hamburger Button */
+
+    .menu-toggle {
+        display: block;
+        position: absolute;
+        right: 30px;
+        top: 12px;
+    }
+
+    /* Hide Navigation by Default */
+
+    .header nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+
+        width: 100%;
+        height: auto;
+
+        background-color: #24344B;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        padding: 15px 20px;
+        gap: 5px;
+
+        box-sizing: border-box;
+        z-index: 1000;
+    }
+
+    /* Show Navigation When Clicked */
+
+    .header nav.active {
+        display: flex;
+    }
+
+    /* Navigation Links */
+
+    .header nav a {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+        padding: 12px 15px;
+    }
+}
+
+
+
+/* Responsive Design - Mobile */
+/* Screen width: 767px and below */
+
+@media screen and (max-width: 767px) {
+
+    .header {
+        min-height: 65px;
+    }
+
+    /* Smaller Logo */
+
+    .logo {
+        left: 15px;
+        height: 65px;
+    }
+
+    .logo img {
+        width: 115px;
+    }
+
+    /* Show Hamburger Button */
+
+    .menu-toggle {
+        display: block;
+        position: absolute;
+        right: 15px;
+        top: 10px;
+    }
+
+    /* Hide Navigation by Default */
+
+    .header nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+
+        width: 100%;
+        height: auto;
+
+        background-color: #24344B;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        padding: 12px 15px;
+        gap: 5px;
+
+        box-sizing: border-box;
+        z-index: 1000;
+    }
+
+    /* Show Navigation When Clicked */
+
+    .header nav.active {
+        display: flex;
+    }
+
+    /* Navigation Links */
+
+    .header nav a {
+        width: 100%;
+        box-sizing: border-box;
+        font-size: 17px;
+        text-align: center;
+        padding: 12px;
+    }
+}
+
+
+
+
